@@ -1,8 +1,0 @@
-name: Night Assault
-name es: Asalto nocturno
-map: 3
-stars: 2
-level: 14
-round: m01 x4
-round: m03 x2, m04 x2
-round: b40

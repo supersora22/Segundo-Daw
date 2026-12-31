@@ -1,8 +1,0 @@
-name: Ruins
-name es: Ruinas
-map: 28
-level: 20
-stars: 3
-round: m01 x4, m03 x2
-round: m02 x3 / m04 x3
-files: B38B85E100CEEEE1
