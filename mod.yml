@@ -1,337 +1,1829 @@
-title: Mirage Arena Reborn - Test Fights
+title: Mirage Arena Reborn for Switch
 originalAuthor: Yokimitsuro
-description: Three test fights for the online Mirage Arena. It needs the Mirage Arena Reborn test version.
+description: Online multiplayer for the Mirage Arena on Nintendo Switch, with the same servers as the PC version. Switch version by Supersora22.
 game: bbs
 assets:
-- name: arc/boss/b21ex00.arc
+- name: arc/boss/b01ex00.arc
   method: copy
   source:
-  - name: assets/arc/boss/b21ex00.arc
-- name: arc/boss/b21ex00d.arc
+  - name: assets/arc/boss/b01ex00.arc
+- name: remastered/arc/boss/b01ex00.arc/JP_b01ex00_arc0.dds
   method: copy
   source:
-  - name: assets/arc/boss/b21ex00d.arc
-- name: arc/map/vs27.arc
+  - name: assets/remastered/arc/boss/b01ex00.arc/JP_b01ex00_arc0.dds
+- name: arc/boss/b12ex00.arc
   method: copy
   source:
-  - name: assets/arc/map/vs27.arc
-- name: arc/map/vs28.arc
+  - name: assets/arc/boss/b12ex00.arc
+- name: remastered/arc/boss/b12ex00.arc/JP_b12ex00_arc0.dds
   method: copy
   source:
-  - name: assets/arc/map/vs28.arc
-- name: arc/preset/vs/vs27ex.arc
+  - name: assets/remastered/arc/boss/b12ex00.arc/JP_b12ex00_arc0.dds
+- name: arc/boss/b20ex00.arc
   method: copy
   source:
-  - name: assets/arc/preset/vs/vs27ex.arc
-- name: arc/preset/vs/vs28ex.arc
+  - name: assets/arc/boss/b20ex00.arc
+- name: remastered/arc/boss/b20ex00.arc/JP_b20ex00_arc0.dds
   method: copy
   source:
-  - name: assets/arc/preset/vs/vs28ex.arc
-- name: fights/asalto.txt
+  - name: assets/remastered/arc/boss/b20ex00.arc/JP_b20ex00_arc0.dds
+- name: arc/boss/b80ex01.arc
   method: copy
   source:
-  - name: assets/fights/asalto.txt
-- name: fights/maestro.txt
+  - name: assets/arc/boss/b80ex01.arc
+- name: remastered/arc/boss/b80ex01.arc/JP_b80ex01_arc0.dds
   method: copy
   source:
-  - name: assets/fights/maestro.txt
-- name: fights/ruinas.txt
+  - name: assets/remastered/arc/boss/b80ex01.arc/JP_b80ex01_arc0.dds
+- name: arc/boss/b80ex01d.arc
   method: copy
   source:
-  - name: assets/fights/ruinas.txt
-- name: lua/b21ex00.lub
+  - name: assets/arc/boss/b80ex01d.arc
+- name: remastered/arc/boss/b80ex01d.arc/JP_b80ex01d_arc0.dds
   method: copy
   source:
-  - name: assets/lua/b21ex00.lub
-- name: remastered/arc/boss/b21ex00d.arc/JP_b21ex00d_arc0.dds
+  - name: assets/remastered/arc/boss/b80ex01d.arc/JP_b80ex01d_arc0.dds
+- name: remastered/arc/boss/b80ex01d.arc/JP_b80ex01d_arc1.dds
   method: copy
   source:
-  - name: assets/remastered/arc/boss/b21ex00d.arc/JP_b21ex00d_arc0.dds
-- name: remastered/arc/boss/b21ex00d.arc/JP_b21ex00d_arc1.dds
+  - name: assets/remastered/arc/boss/b80ex01d.arc/JP_b80ex01d_arc1.dds
+- name: remastered/arc/boss/b80ex01d.arc/JP_b80ex01d_arc10.dds
   method: copy
   source:
-  - name: assets/remastered/arc/boss/b21ex00d.arc/JP_b21ex00d_arc1.dds
-- name: remastered/arc/boss/b21ex00d.arc/JP_b21ex00d_arc2.dds
+  - name: assets/remastered/arc/boss/b80ex01d.arc/JP_b80ex01d_arc10.dds
+- name: remastered/arc/boss/b80ex01d.arc/JP_b80ex01d_arc11.dds
   method: copy
   source:
-  - name: assets/remastered/arc/boss/b21ex00d.arc/JP_b21ex00d_arc2.dds
-- name: remastered/arc/boss/b21ex00d.arc/JP_b21ex00d_arc3.dds
+  - name: assets/remastered/arc/boss/b80ex01d.arc/JP_b80ex01d_arc11.dds
+- name: remastered/arc/boss/b80ex01d.arc/JP_b80ex01d_arc12.dds
   method: copy
   source:
-  - name: assets/remastered/arc/boss/b21ex00d.arc/JP_b21ex00d_arc3.dds
-- name: remastered/arc/boss/b21ex00d.arc/JP_b21ex00d_arc4.dds
+  - name: assets/remastered/arc/boss/b80ex01d.arc/JP_b80ex01d_arc12.dds
+- name: remastered/arc/boss/b80ex01d.arc/JP_b80ex01d_arc13.dds
   method: copy
   source:
-  - name: assets/remastered/arc/boss/b21ex00d.arc/JP_b21ex00d_arc4.dds
-- name: remastered/arc/boss/b21ex00d.arc/JP_b21ex00d_arc5.dds
+  - name: assets/remastered/arc/boss/b80ex01d.arc/JP_b80ex01d_arc13.dds
+- name: remastered/arc/boss/b80ex01d.arc/JP_b80ex01d_arc14.dds
   method: copy
   source:
-  - name: assets/remastered/arc/boss/b21ex00d.arc/JP_b21ex00d_arc5.dds
-- name: remastered/arc/boss/b21ex00d.arc/JP_b21ex00d_arc6.dds
+  - name: assets/remastered/arc/boss/b80ex01d.arc/JP_b80ex01d_arc14.dds
+- name: remastered/arc/boss/b80ex01d.arc/JP_b80ex01d_arc2.dds
   method: copy
   source:
-  - name: assets/remastered/arc/boss/b21ex00d.arc/JP_b21ex00d_arc6.dds
-- name: remastered/arc/boss/b21ex00d.arc/JP_b21ex00d_arc7.dds
+  - name: assets/remastered/arc/boss/b80ex01d.arc/JP_b80ex01d_arc2.dds
+- name: remastered/arc/boss/b80ex01d.arc/JP_b80ex01d_arc3.dds
   method: copy
   source:
-  - name: assets/remastered/arc/boss/b21ex00d.arc/JP_b21ex00d_arc7.dds
-- name: remastered/arc/map/vs27.arc/JP_vs27_arc0.dds
+  - name: assets/remastered/arc/boss/b80ex01d.arc/JP_b80ex01d_arc3.dds
+- name: remastered/arc/boss/b80ex01d.arc/JP_b80ex01d_arc4.dds
   method: copy
   source:
-  - name: assets/remastered/arc/map/vs27.arc/JP_vs27_arc0.dds
-- name: remastered/arc/map/vs27.arc/JP_vs27_arc1.dds
+  - name: assets/remastered/arc/boss/b80ex01d.arc/JP_b80ex01d_arc4.dds
+- name: remastered/arc/boss/b80ex01d.arc/JP_b80ex01d_arc5.dds
   method: copy
   source:
-  - name: assets/remastered/arc/map/vs27.arc/JP_vs27_arc1.dds
-- name: remastered/arc/map/vs27.arc/JP_vs27_arc10.dds
+  - name: assets/remastered/arc/boss/b80ex01d.arc/JP_b80ex01d_arc5.dds
+- name: remastered/arc/boss/b80ex01d.arc/JP_b80ex01d_arc6.dds
   method: copy
   source:
-  - name: assets/remastered/arc/map/vs27.arc/JP_vs27_arc10.dds
-- name: remastered/arc/map/vs27.arc/JP_vs27_arc11.dds
+  - name: assets/remastered/arc/boss/b80ex01d.arc/JP_b80ex01d_arc6.dds
+- name: remastered/arc/boss/b80ex01d.arc/JP_b80ex01d_arc7.dds
   method: copy
   source:
-  - name: assets/remastered/arc/map/vs27.arc/JP_vs27_arc11.dds
-- name: remastered/arc/map/vs27.arc/JP_vs27_arc12.dds
+  - name: assets/remastered/arc/boss/b80ex01d.arc/JP_b80ex01d_arc7.dds
+- name: remastered/arc/boss/b80ex01d.arc/JP_b80ex01d_arc8.dds
   method: copy
   source:
-  - name: assets/remastered/arc/map/vs27.arc/JP_vs27_arc12.dds
-- name: remastered/arc/map/vs27.arc/JP_vs27_arc13.dds
+  - name: assets/remastered/arc/boss/b80ex01d.arc/JP_b80ex01d_arc8.dds
+- name: remastered/arc/boss/b80ex01d.arc/JP_b80ex01d_arc9.dds
   method: copy
   source:
-  - name: assets/remastered/arc/map/vs27.arc/JP_vs27_arc13.dds
-- name: remastered/arc/map/vs27.arc/JP_vs27_arc14.dds
+  - name: assets/remastered/arc/boss/b80ex01d.arc/JP_b80ex01d_arc9.dds
+- name: arc/boss/b80ex02.arc
   method: copy
   source:
-  - name: assets/remastered/arc/map/vs27.arc/JP_vs27_arc14.dds
-- name: remastered/arc/map/vs27.arc/JP_vs27_arc15.dds
+  - name: assets/arc/boss/b80ex02.arc
+- name: remastered/arc/boss/b80ex02.arc/JP_b80ex02_arc0.dds
   method: copy
   source:
-  - name: assets/remastered/arc/map/vs27.arc/JP_vs27_arc15.dds
-- name: remastered/arc/map/vs27.arc/JP_vs27_arc16.dds
+  - name: assets/remastered/arc/boss/b80ex02.arc/JP_b80ex02_arc0.dds
+- name: arc/boss/b80ex02d.arc
   method: copy
   source:
-  - name: assets/remastered/arc/map/vs27.arc/JP_vs27_arc16.dds
-- name: remastered/arc/map/vs27.arc/JP_vs27_arc17.dds
+  - name: assets/arc/boss/b80ex02d.arc
+- name: remastered/arc/boss/b80ex02d.arc/JP_b80ex02d_arc0.dds
   method: copy
   source:
-  - name: assets/remastered/arc/map/vs27.arc/JP_vs27_arc17.dds
-- name: remastered/arc/map/vs27.arc/JP_vs27_arc18.dds
+  - name: assets/remastered/arc/boss/b80ex02d.arc/JP_b80ex02d_arc0.dds
+- name: remastered/arc/boss/b80ex02d.arc/JP_b80ex02d_arc1.dds
   method: copy
   source:
-  - name: assets/remastered/arc/map/vs27.arc/JP_vs27_arc18.dds
-- name: remastered/arc/map/vs27.arc/JP_vs27_arc19.dds
+  - name: assets/remastered/arc/boss/b80ex02d.arc/JP_b80ex02d_arc1.dds
+- name: remastered/arc/boss/b80ex02d.arc/JP_b80ex02d_arc10.dds
   method: copy
   source:
-  - name: assets/remastered/arc/map/vs27.arc/JP_vs27_arc19.dds
-- name: remastered/arc/map/vs27.arc/JP_vs27_arc2.dds
+  - name: assets/remastered/arc/boss/b80ex02d.arc/JP_b80ex02d_arc10.dds
+- name: remastered/arc/boss/b80ex02d.arc/JP_b80ex02d_arc11.dds
   method: copy
   source:
-  - name: assets/remastered/arc/map/vs27.arc/JP_vs27_arc2.dds
-- name: remastered/arc/map/vs27.arc/JP_vs27_arc20.dds
+  - name: assets/remastered/arc/boss/b80ex02d.arc/JP_b80ex02d_arc11.dds
+- name: remastered/arc/boss/b80ex02d.arc/JP_b80ex02d_arc12.dds
   method: copy
   source:
-  - name: assets/remastered/arc/map/vs27.arc/JP_vs27_arc20.dds
-- name: remastered/arc/map/vs27.arc/JP_vs27_arc21.dds
+  - name: assets/remastered/arc/boss/b80ex02d.arc/JP_b80ex02d_arc12.dds
+- name: remastered/arc/boss/b80ex02d.arc/JP_b80ex02d_arc13.dds
   method: copy
   source:
-  - name: assets/remastered/arc/map/vs27.arc/JP_vs27_arc21.dds
-- name: remastered/arc/map/vs27.arc/JP_vs27_arc3.dds
+  - name: assets/remastered/arc/boss/b80ex02d.arc/JP_b80ex02d_arc13.dds
+- name: remastered/arc/boss/b80ex02d.arc/JP_b80ex02d_arc14.dds
   method: copy
   source:
-  - name: assets/remastered/arc/map/vs27.arc/JP_vs27_arc3.dds
-- name: remastered/arc/map/vs27.arc/JP_vs27_arc4.dds
+  - name: assets/remastered/arc/boss/b80ex02d.arc/JP_b80ex02d_arc14.dds
+- name: remastered/arc/boss/b80ex02d.arc/JP_b80ex02d_arc15.dds
   method: copy
   source:
-  - name: assets/remastered/arc/map/vs27.arc/JP_vs27_arc4.dds
-- name: remastered/arc/map/vs27.arc/JP_vs27_arc5.dds
+  - name: assets/remastered/arc/boss/b80ex02d.arc/JP_b80ex02d_arc15.dds
+- name: remastered/arc/boss/b80ex02d.arc/JP_b80ex02d_arc16.dds
   method: copy
   source:
-  - name: assets/remastered/arc/map/vs27.arc/JP_vs27_arc5.dds
-- name: remastered/arc/map/vs27.arc/JP_vs27_arc6.dds
+  - name: assets/remastered/arc/boss/b80ex02d.arc/JP_b80ex02d_arc16.dds
+- name: remastered/arc/boss/b80ex02d.arc/JP_b80ex02d_arc17.dds
   method: copy
   source:
-  - name: assets/remastered/arc/map/vs27.arc/JP_vs27_arc6.dds
-- name: remastered/arc/map/vs27.arc/JP_vs27_arc7.dds
+  - name: assets/remastered/arc/boss/b80ex02d.arc/JP_b80ex02d_arc17.dds
+- name: remastered/arc/boss/b80ex02d.arc/JP_b80ex02d_arc18.dds
   method: copy
   source:
-  - name: assets/remastered/arc/map/vs27.arc/JP_vs27_arc7.dds
-- name: remastered/arc/map/vs27.arc/JP_vs27_arc8.dds
+  - name: assets/remastered/arc/boss/b80ex02d.arc/JP_b80ex02d_arc18.dds
+- name: remastered/arc/boss/b80ex02d.arc/JP_b80ex02d_arc19.dds
   method: copy
   source:
-  - name: assets/remastered/arc/map/vs27.arc/JP_vs27_arc8.dds
-- name: remastered/arc/map/vs27.arc/JP_vs27_arc9.dds
+  - name: assets/remastered/arc/boss/b80ex02d.arc/JP_b80ex02d_arc19.dds
+- name: remastered/arc/boss/b80ex02d.arc/JP_b80ex02d_arc2.dds
   method: copy
   source:
-  - name: assets/remastered/arc/map/vs27.arc/JP_vs27_arc9.dds
-- name: remastered/arc/map/vs28.arc/JP_vs28_arc0.dds
+  - name: assets/remastered/arc/boss/b80ex02d.arc/JP_b80ex02d_arc2.dds
+- name: remastered/arc/boss/b80ex02d.arc/JP_b80ex02d_arc20.dds
   method: copy
   source:
-  - name: assets/remastered/arc/map/vs28.arc/JP_vs28_arc0.dds
-- name: remastered/arc/map/vs28.arc/JP_vs28_arc1.dds
+  - name: assets/remastered/arc/boss/b80ex02d.arc/JP_b80ex02d_arc20.dds
+- name: remastered/arc/boss/b80ex02d.arc/JP_b80ex02d_arc3.dds
   method: copy
   source:
-  - name: assets/remastered/arc/map/vs28.arc/JP_vs28_arc1.dds
-- name: remastered/arc/map/vs28.arc/JP_vs28_arc10.dds
+  - name: assets/remastered/arc/boss/b80ex02d.arc/JP_b80ex02d_arc3.dds
+- name: remastered/arc/boss/b80ex02d.arc/JP_b80ex02d_arc4.dds
   method: copy
   source:
-  - name: assets/remastered/arc/map/vs28.arc/JP_vs28_arc10.dds
-- name: remastered/arc/map/vs28.arc/JP_vs28_arc11.dds
+  - name: assets/remastered/arc/boss/b80ex02d.arc/JP_b80ex02d_arc4.dds
+- name: remastered/arc/boss/b80ex02d.arc/JP_b80ex02d_arc5.dds
   method: copy
   source:
-  - name: assets/remastered/arc/map/vs28.arc/JP_vs28_arc11.dds
-- name: remastered/arc/map/vs28.arc/JP_vs28_arc12.dds
+  - name: assets/remastered/arc/boss/b80ex02d.arc/JP_b80ex02d_arc5.dds
+- name: remastered/arc/boss/b80ex02d.arc/JP_b80ex02d_arc6.dds
   method: copy
   source:
-  - name: assets/remastered/arc/map/vs28.arc/JP_vs28_arc12.dds
-- name: remastered/arc/map/vs28.arc/JP_vs28_arc13.dds
+  - name: assets/remastered/arc/boss/b80ex02d.arc/JP_b80ex02d_arc6.dds
+- name: remastered/arc/boss/b80ex02d.arc/JP_b80ex02d_arc7.dds
   method: copy
   source:
-  - name: assets/remastered/arc/map/vs28.arc/JP_vs28_arc13.dds
-- name: remastered/arc/map/vs28.arc/JP_vs28_arc14.dds
+  - name: assets/remastered/arc/boss/b80ex02d.arc/JP_b80ex02d_arc7.dds
+- name: remastered/arc/boss/b80ex02d.arc/JP_b80ex02d_arc8.dds
   method: copy
   source:
-  - name: assets/remastered/arc/map/vs28.arc/JP_vs28_arc14.dds
-- name: remastered/arc/map/vs28.arc/JP_vs28_arc15.dds
+  - name: assets/remastered/arc/boss/b80ex02d.arc/JP_b80ex02d_arc8.dds
+- name: remastered/arc/boss/b80ex02d.arc/JP_b80ex02d_arc9.dds
   method: copy
   source:
-  - name: assets/remastered/arc/map/vs28.arc/JP_vs28_arc15.dds
-- name: remastered/arc/map/vs28.arc/JP_vs28_arc16.dds
+  - name: assets/remastered/arc/boss/b80ex02d.arc/JP_b80ex02d_arc9.dds
+- name: arc/gimmick/g13vs00.arc
   method: copy
   source:
-  - name: assets/remastered/arc/map/vs28.arc/JP_vs28_arc16.dds
-- name: remastered/arc/map/vs28.arc/JP_vs28_arc17.dds
+  - name: assets/arc/gimmick/g13vs00.arc
+- name: arc/map/vs01.arc
   method: copy
   source:
-  - name: assets/remastered/arc/map/vs28.arc/JP_vs28_arc17.dds
-- name: remastered/arc/map/vs28.arc/JP_vs28_arc18.dds
+  - name: assets/arc/map/vs01.arc
+- name: remastered/arc/map/vs01.arc/JP_vs01_arc0.dds
   method: copy
   source:
-  - name: assets/remastered/arc/map/vs28.arc/JP_vs28_arc18.dds
-- name: remastered/arc/map/vs28.arc/JP_vs28_arc19.dds
+  - name: assets/remastered/arc/map/vs01.arc/JP_vs01_arc0.dds
+- name: remastered/arc/map/vs01.arc/JP_vs01_arc1.dds
   method: copy
   source:
-  - name: assets/remastered/arc/map/vs28.arc/JP_vs28_arc19.dds
-- name: remastered/arc/map/vs28.arc/JP_vs28_arc2.dds
+  - name: assets/remastered/arc/map/vs01.arc/JP_vs01_arc1.dds
+- name: remastered/arc/map/vs01.arc/JP_vs01_arc10.dds
   method: copy
   source:
-  - name: assets/remastered/arc/map/vs28.arc/JP_vs28_arc2.dds
-- name: remastered/arc/map/vs28.arc/JP_vs28_arc20.dds
+  - name: assets/remastered/arc/map/vs01.arc/JP_vs01_arc10.dds
+- name: remastered/arc/map/vs01.arc/JP_vs01_arc11.dds
   method: copy
   source:
-  - name: assets/remastered/arc/map/vs28.arc/JP_vs28_arc20.dds
-- name: remastered/arc/map/vs28.arc/JP_vs28_arc21.dds
+  - name: assets/remastered/arc/map/vs01.arc/JP_vs01_arc11.dds
+- name: remastered/arc/map/vs01.arc/JP_vs01_arc12.dds
   method: copy
   source:
-  - name: assets/remastered/arc/map/vs28.arc/JP_vs28_arc21.dds
-- name: remastered/arc/map/vs28.arc/JP_vs28_arc22.dds
+  - name: assets/remastered/arc/map/vs01.arc/JP_vs01_arc12.dds
+- name: remastered/arc/map/vs01.arc/JP_vs01_arc13.dds
   method: copy
   source:
-  - name: assets/remastered/arc/map/vs28.arc/JP_vs28_arc22.dds
-- name: remastered/arc/map/vs28.arc/JP_vs28_arc23.dds
+  - name: assets/remastered/arc/map/vs01.arc/JP_vs01_arc13.dds
+- name: remastered/arc/map/vs01.arc/JP_vs01_arc14.dds
   method: copy
   source:
-  - name: assets/remastered/arc/map/vs28.arc/JP_vs28_arc23.dds
-- name: remastered/arc/map/vs28.arc/JP_vs28_arc24.dds
+  - name: assets/remastered/arc/map/vs01.arc/JP_vs01_arc14.dds
+- name: remastered/arc/map/vs01.arc/JP_vs01_arc15.dds
   method: copy
   source:
-  - name: assets/remastered/arc/map/vs28.arc/JP_vs28_arc24.dds
-- name: remastered/arc/map/vs28.arc/JP_vs28_arc25.dds
+  - name: assets/remastered/arc/map/vs01.arc/JP_vs01_arc15.dds
+- name: remastered/arc/map/vs01.arc/JP_vs01_arc16.dds
   method: copy
   source:
-  - name: assets/remastered/arc/map/vs28.arc/JP_vs28_arc25.dds
-- name: remastered/arc/map/vs28.arc/JP_vs28_arc26.dds
+  - name: assets/remastered/arc/map/vs01.arc/JP_vs01_arc16.dds
+- name: remastered/arc/map/vs01.arc/JP_vs01_arc17.dds
   method: copy
   source:
-  - name: assets/remastered/arc/map/vs28.arc/JP_vs28_arc26.dds
-- name: remastered/arc/map/vs28.arc/JP_vs28_arc27.dds
+  - name: assets/remastered/arc/map/vs01.arc/JP_vs01_arc17.dds
+- name: remastered/arc/map/vs01.arc/JP_vs01_arc18.dds
   method: copy
   source:
-  - name: assets/remastered/arc/map/vs28.arc/JP_vs28_arc27.dds
-- name: remastered/arc/map/vs28.arc/JP_vs28_arc28.dds
+  - name: assets/remastered/arc/map/vs01.arc/JP_vs01_arc18.dds
+- name: remastered/arc/map/vs01.arc/JP_vs01_arc19.dds
   method: copy
   source:
-  - name: assets/remastered/arc/map/vs28.arc/JP_vs28_arc28.dds
-- name: remastered/arc/map/vs28.arc/JP_vs28_arc29.dds
+  - name: assets/remastered/arc/map/vs01.arc/JP_vs01_arc19.dds
+- name: remastered/arc/map/vs01.arc/JP_vs01_arc2.dds
   method: copy
   source:
-  - name: assets/remastered/arc/map/vs28.arc/JP_vs28_arc29.dds
-- name: remastered/arc/map/vs28.arc/JP_vs28_arc3.dds
+  - name: assets/remastered/arc/map/vs01.arc/JP_vs01_arc2.dds
+- name: remastered/arc/map/vs01.arc/JP_vs01_arc20.dds
   method: copy
   source:
-  - name: assets/remastered/arc/map/vs28.arc/JP_vs28_arc3.dds
-- name: remastered/arc/map/vs28.arc/JP_vs28_arc30.dds
+  - name: assets/remastered/arc/map/vs01.arc/JP_vs01_arc20.dds
+- name: remastered/arc/map/vs01.arc/JP_vs01_arc21.dds
   method: copy
   source:
-  - name: assets/remastered/arc/map/vs28.arc/JP_vs28_arc30.dds
-- name: remastered/arc/map/vs28.arc/JP_vs28_arc31.dds
+  - name: assets/remastered/arc/map/vs01.arc/JP_vs01_arc21.dds
+- name: remastered/arc/map/vs01.arc/JP_vs01_arc22.dds
   method: copy
   source:
-  - name: assets/remastered/arc/map/vs28.arc/JP_vs28_arc31.dds
-- name: remastered/arc/map/vs28.arc/JP_vs28_arc32.dds
+  - name: assets/remastered/arc/map/vs01.arc/JP_vs01_arc22.dds
+- name: remastered/arc/map/vs01.arc/JP_vs01_arc23.dds
   method: copy
   source:
-  - name: assets/remastered/arc/map/vs28.arc/JP_vs28_arc32.dds
-- name: remastered/arc/map/vs28.arc/JP_vs28_arc33.dds
+  - name: assets/remastered/arc/map/vs01.arc/JP_vs01_arc23.dds
+- name: remastered/arc/map/vs01.arc/JP_vs01_arc24.dds
   method: copy
   source:
-  - name: assets/remastered/arc/map/vs28.arc/JP_vs28_arc33.dds
-- name: remastered/arc/map/vs28.arc/JP_vs28_arc34.dds
+  - name: assets/remastered/arc/map/vs01.arc/JP_vs01_arc24.dds
+- name: remastered/arc/map/vs01.arc/JP_vs01_arc25.dds
   method: copy
   source:
-  - name: assets/remastered/arc/map/vs28.arc/JP_vs28_arc34.dds
-- name: remastered/arc/map/vs28.arc/JP_vs28_arc35.dds
+  - name: assets/remastered/arc/map/vs01.arc/JP_vs01_arc25.dds
+- name: remastered/arc/map/vs01.arc/JP_vs01_arc26.dds
   method: copy
   source:
-  - name: assets/remastered/arc/map/vs28.arc/JP_vs28_arc35.dds
-- name: remastered/arc/map/vs28.arc/JP_vs28_arc36.dds
+  - name: assets/remastered/arc/map/vs01.arc/JP_vs01_arc26.dds
+- name: remastered/arc/map/vs01.arc/JP_vs01_arc27.dds
   method: copy
   source:
-  - name: assets/remastered/arc/map/vs28.arc/JP_vs28_arc36.dds
-- name: remastered/arc/map/vs28.arc/JP_vs28_arc37.dds
+  - name: assets/remastered/arc/map/vs01.arc/JP_vs01_arc27.dds
+- name: remastered/arc/map/vs01.arc/JP_vs01_arc28.dds
   method: copy
   source:
-  - name: assets/remastered/arc/map/vs28.arc/JP_vs28_arc37.dds
-- name: remastered/arc/map/vs28.arc/JP_vs28_arc38.dds
+  - name: assets/remastered/arc/map/vs01.arc/JP_vs01_arc28.dds
+- name: remastered/arc/map/vs01.arc/JP_vs01_arc29.dds
   method: copy
   source:
-  - name: assets/remastered/arc/map/vs28.arc/JP_vs28_arc38.dds
-- name: remastered/arc/map/vs28.arc/JP_vs28_arc39.dds
+  - name: assets/remastered/arc/map/vs01.arc/JP_vs01_arc29.dds
+- name: remastered/arc/map/vs01.arc/JP_vs01_arc3.dds
   method: copy
   source:
-  - name: assets/remastered/arc/map/vs28.arc/JP_vs28_arc39.dds
-- name: remastered/arc/map/vs28.arc/JP_vs28_arc4.dds
+  - name: assets/remastered/arc/map/vs01.arc/JP_vs01_arc3.dds
+- name: remastered/arc/map/vs01.arc/JP_vs01_arc30.dds
   method: copy
   source:
-  - name: assets/remastered/arc/map/vs28.arc/JP_vs28_arc4.dds
-- name: remastered/arc/map/vs28.arc/JP_vs28_arc40.dds
+  - name: assets/remastered/arc/map/vs01.arc/JP_vs01_arc30.dds
+- name: remastered/arc/map/vs01.arc/JP_vs01_arc31.dds
   method: copy
   source:
-  - name: assets/remastered/arc/map/vs28.arc/JP_vs28_arc40.dds
-- name: remastered/arc/map/vs28.arc/JP_vs28_arc41.dds
+  - name: assets/remastered/arc/map/vs01.arc/JP_vs01_arc31.dds
+- name: remastered/arc/map/vs01.arc/JP_vs01_arc32.dds
   method: copy
   source:
-  - name: assets/remastered/arc/map/vs28.arc/JP_vs28_arc41.dds
-- name: remastered/arc/map/vs28.arc/JP_vs28_arc42.dds
+  - name: assets/remastered/arc/map/vs01.arc/JP_vs01_arc32.dds
+- name: remastered/arc/map/vs01.arc/JP_vs01_arc33.dds
   method: copy
   source:
-  - name: assets/remastered/arc/map/vs28.arc/JP_vs28_arc42.dds
-- name: remastered/arc/map/vs28.arc/JP_vs28_arc5.dds
+  - name: assets/remastered/arc/map/vs01.arc/JP_vs01_arc33.dds
+- name: remastered/arc/map/vs01.arc/JP_vs01_arc34.dds
   method: copy
   source:
-  - name: assets/remastered/arc/map/vs28.arc/JP_vs28_arc5.dds
-- name: remastered/arc/map/vs28.arc/JP_vs28_arc6.dds
+  - name: assets/remastered/arc/map/vs01.arc/JP_vs01_arc34.dds
+- name: remastered/arc/map/vs01.arc/JP_vs01_arc35.dds
   method: copy
   source:
-  - name: assets/remastered/arc/map/vs28.arc/JP_vs28_arc6.dds
-- name: remastered/arc/map/vs28.arc/JP_vs28_arc7.dds
+  - name: assets/remastered/arc/map/vs01.arc/JP_vs01_arc35.dds
+- name: remastered/arc/map/vs01.arc/JP_vs01_arc36.dds
   method: copy
   source:
-  - name: assets/remastered/arc/map/vs28.arc/JP_vs28_arc7.dds
-- name: remastered/arc/map/vs28.arc/JP_vs28_arc8.dds
+  - name: assets/remastered/arc/map/vs01.arc/JP_vs01_arc36.dds
+- name: remastered/arc/map/vs01.arc/JP_vs01_arc37.dds
   method: copy
   source:
-  - name: assets/remastered/arc/map/vs28.arc/JP_vs28_arc8.dds
-- name: remastered/arc/map/vs28.arc/JP_vs28_arc9.dds
+  - name: assets/remastered/arc/map/vs01.arc/JP_vs01_arc37.dds
+- name: remastered/arc/map/vs01.arc/JP_vs01_arc38.dds
   method: copy
   source:
-  - name: assets/remastered/arc/map/vs28.arc/JP_vs28_arc9.dds
+  - name: assets/remastered/arc/map/vs01.arc/JP_vs01_arc38.dds
+- name: remastered/arc/map/vs01.arc/JP_vs01_arc39.dds
+  method: copy
+  source:
+  - name: assets/remastered/arc/map/vs01.arc/JP_vs01_arc39.dds
+- name: remastered/arc/map/vs01.arc/JP_vs01_arc4.dds
+  method: copy
+  source:
+  - name: assets/remastered/arc/map/vs01.arc/JP_vs01_arc4.dds
+- name: remastered/arc/map/vs01.arc/JP_vs01_arc40.dds
+  method: copy
+  source:
+  - name: assets/remastered/arc/map/vs01.arc/JP_vs01_arc40.dds
+- name: remastered/arc/map/vs01.arc/JP_vs01_arc41.dds
+  method: copy
+  source:
+  - name: assets/remastered/arc/map/vs01.arc/JP_vs01_arc41.dds
+- name: remastered/arc/map/vs01.arc/JP_vs01_arc42.dds
+  method: copy
+  source:
+  - name: assets/remastered/arc/map/vs01.arc/JP_vs01_arc42.dds
+- name: remastered/arc/map/vs01.arc/JP_vs01_arc43.dds
+  method: copy
+  source:
+  - name: assets/remastered/arc/map/vs01.arc/JP_vs01_arc43.dds
+- name: remastered/arc/map/vs01.arc/JP_vs01_arc44.dds
+  method: copy
+  source:
+  - name: assets/remastered/arc/map/vs01.arc/JP_vs01_arc44.dds
+- name: remastered/arc/map/vs01.arc/JP_vs01_arc45.dds
+  method: copy
+  source:
+  - name: assets/remastered/arc/map/vs01.arc/JP_vs01_arc45.dds
+- name: remastered/arc/map/vs01.arc/JP_vs01_arc46.dds
+  method: copy
+  source:
+  - name: assets/remastered/arc/map/vs01.arc/JP_vs01_arc46.dds
+- name: remastered/arc/map/vs01.arc/JP_vs01_arc47.dds
+  method: copy
+  source:
+  - name: assets/remastered/arc/map/vs01.arc/JP_vs01_arc47.dds
+- name: remastered/arc/map/vs01.arc/JP_vs01_arc48.dds
+  method: copy
+  source:
+  - name: assets/remastered/arc/map/vs01.arc/JP_vs01_arc48.dds
+- name: remastered/arc/map/vs01.arc/JP_vs01_arc49.dds
+  method: copy
+  source:
+  - name: assets/remastered/arc/map/vs01.arc/JP_vs01_arc49.dds
+- name: remastered/arc/map/vs01.arc/JP_vs01_arc5.dds
+  method: copy
+  source:
+  - name: assets/remastered/arc/map/vs01.arc/JP_vs01_arc5.dds
+- name: remastered/arc/map/vs01.arc/JP_vs01_arc50.dds
+  method: copy
+  source:
+  - name: assets/remastered/arc/map/vs01.arc/JP_vs01_arc50.dds
+- name: remastered/arc/map/vs01.arc/JP_vs01_arc51.dds
+  method: copy
+  source:
+  - name: assets/remastered/arc/map/vs01.arc/JP_vs01_arc51.dds
+- name: remastered/arc/map/vs01.arc/JP_vs01_arc52.dds
+  method: copy
+  source:
+  - name: assets/remastered/arc/map/vs01.arc/JP_vs01_arc52.dds
+- name: remastered/arc/map/vs01.arc/JP_vs01_arc53.dds
+  method: copy
+  source:
+  - name: assets/remastered/arc/map/vs01.arc/JP_vs01_arc53.dds
+- name: remastered/arc/map/vs01.arc/JP_vs01_arc54.dds
+  method: copy
+  source:
+  - name: assets/remastered/arc/map/vs01.arc/JP_vs01_arc54.dds
+- name: remastered/arc/map/vs01.arc/JP_vs01_arc55.dds
+  method: copy
+  source:
+  - name: assets/remastered/arc/map/vs01.arc/JP_vs01_arc55.dds
+- name: remastered/arc/map/vs01.arc/JP_vs01_arc56.dds
+  method: copy
+  source:
+  - name: assets/remastered/arc/map/vs01.arc/JP_vs01_arc56.dds
+- name: remastered/arc/map/vs01.arc/JP_vs01_arc57.dds
+  method: copy
+  source:
+  - name: assets/remastered/arc/map/vs01.arc/JP_vs01_arc57.dds
+- name: remastered/arc/map/vs01.arc/JP_vs01_arc58.dds
+  method: copy
+  source:
+  - name: assets/remastered/arc/map/vs01.arc/JP_vs01_arc58.dds
+- name: remastered/arc/map/vs01.arc/JP_vs01_arc59.dds
+  method: copy
+  source:
+  - name: assets/remastered/arc/map/vs01.arc/JP_vs01_arc59.dds
+- name: remastered/arc/map/vs01.arc/JP_vs01_arc6.dds
+  method: copy
+  source:
+  - name: assets/remastered/arc/map/vs01.arc/JP_vs01_arc6.dds
+- name: remastered/arc/map/vs01.arc/JP_vs01_arc60.dds
+  method: copy
+  source:
+  - name: assets/remastered/arc/map/vs01.arc/JP_vs01_arc60.dds
+- name: remastered/arc/map/vs01.arc/JP_vs01_arc61.dds
+  method: copy
+  source:
+  - name: assets/remastered/arc/map/vs01.arc/JP_vs01_arc61.dds
+- name: remastered/arc/map/vs01.arc/JP_vs01_arc62.dds
+  method: copy
+  source:
+  - name: assets/remastered/arc/map/vs01.arc/JP_vs01_arc62.dds
+- name: remastered/arc/map/vs01.arc/JP_vs01_arc7.dds
+  method: copy
+  source:
+  - name: assets/remastered/arc/map/vs01.arc/JP_vs01_arc7.dds
+- name: remastered/arc/map/vs01.arc/JP_vs01_arc8.dds
+  method: copy
+  source:
+  - name: assets/remastered/arc/map/vs01.arc/JP_vs01_arc8.dds
+- name: remastered/arc/map/vs01.arc/JP_vs01_arc9.dds
+  method: copy
+  source:
+  - name: assets/remastered/arc/map/vs01.arc/JP_vs01_arc9.dds
+- name: arc/map/vs21.arc
+  method: copy
+  source:
+  - name: assets/arc/map/vs21.arc
+- name: remastered/arc/map/vs21.arc/JP_vs21_arc0.dds
+  method: copy
+  source:
+  - name: assets/remastered/arc/map/vs21.arc/JP_vs21_arc0.dds
+- name: remastered/arc/map/vs21.arc/JP_vs21_arc1.dds
+  method: copy
+  source:
+  - name: assets/remastered/arc/map/vs21.arc/JP_vs21_arc1.dds
+- name: remastered/arc/map/vs21.arc/JP_vs21_arc10.dds
+  method: copy
+  source:
+  - name: assets/remastered/arc/map/vs21.arc/JP_vs21_arc10.dds
+- name: remastered/arc/map/vs21.arc/JP_vs21_arc11.dds
+  method: copy
+  source:
+  - name: assets/remastered/arc/map/vs21.arc/JP_vs21_arc11.dds
+- name: remastered/arc/map/vs21.arc/JP_vs21_arc12.dds
+  method: copy
+  source:
+  - name: assets/remastered/arc/map/vs21.arc/JP_vs21_arc12.dds
+- name: remastered/arc/map/vs21.arc/JP_vs21_arc13.dds
+  method: copy
+  source:
+  - name: assets/remastered/arc/map/vs21.arc/JP_vs21_arc13.dds
+- name: remastered/arc/map/vs21.arc/JP_vs21_arc14.dds
+  method: copy
+  source:
+  - name: assets/remastered/arc/map/vs21.arc/JP_vs21_arc14.dds
+- name: remastered/arc/map/vs21.arc/JP_vs21_arc15.dds
+  method: copy
+  source:
+  - name: assets/remastered/arc/map/vs21.arc/JP_vs21_arc15.dds
+- name: remastered/arc/map/vs21.arc/JP_vs21_arc16.dds
+  method: copy
+  source:
+  - name: assets/remastered/arc/map/vs21.arc/JP_vs21_arc16.dds
+- name: remastered/arc/map/vs21.arc/JP_vs21_arc17.dds
+  method: copy
+  source:
+  - name: assets/remastered/arc/map/vs21.arc/JP_vs21_arc17.dds
+- name: remastered/arc/map/vs21.arc/JP_vs21_arc18.dds
+  method: copy
+  source:
+  - name: assets/remastered/arc/map/vs21.arc/JP_vs21_arc18.dds
+- name: remastered/arc/map/vs21.arc/JP_vs21_arc19.dds
+  method: copy
+  source:
+  - name: assets/remastered/arc/map/vs21.arc/JP_vs21_arc19.dds
+- name: remastered/arc/map/vs21.arc/JP_vs21_arc2.dds
+  method: copy
+  source:
+  - name: assets/remastered/arc/map/vs21.arc/JP_vs21_arc2.dds
+- name: remastered/arc/map/vs21.arc/JP_vs21_arc20.dds
+  method: copy
+  source:
+  - name: assets/remastered/arc/map/vs21.arc/JP_vs21_arc20.dds
+- name: remastered/arc/map/vs21.arc/JP_vs21_arc21.dds
+  method: copy
+  source:
+  - name: assets/remastered/arc/map/vs21.arc/JP_vs21_arc21.dds
+- name: remastered/arc/map/vs21.arc/JP_vs21_arc22.dds
+  method: copy
+  source:
+  - name: assets/remastered/arc/map/vs21.arc/JP_vs21_arc22.dds
+- name: remastered/arc/map/vs21.arc/JP_vs21_arc23.dds
+  method: copy
+  source:
+  - name: assets/remastered/arc/map/vs21.arc/JP_vs21_arc23.dds
+- name: remastered/arc/map/vs21.arc/JP_vs21_arc24.dds
+  method: copy
+  source:
+  - name: assets/remastered/arc/map/vs21.arc/JP_vs21_arc24.dds
+- name: remastered/arc/map/vs21.arc/JP_vs21_arc25.dds
+  method: copy
+  source:
+  - name: assets/remastered/arc/map/vs21.arc/JP_vs21_arc25.dds
+- name: remastered/arc/map/vs21.arc/JP_vs21_arc26.dds
+  method: copy
+  source:
+  - name: assets/remastered/arc/map/vs21.arc/JP_vs21_arc26.dds
+- name: remastered/arc/map/vs21.arc/JP_vs21_arc27.dds
+  method: copy
+  source:
+  - name: assets/remastered/arc/map/vs21.arc/JP_vs21_arc27.dds
+- name: remastered/arc/map/vs21.arc/JP_vs21_arc28.dds
+  method: copy
+  source:
+  - name: assets/remastered/arc/map/vs21.arc/JP_vs21_arc28.dds
+- name: remastered/arc/map/vs21.arc/JP_vs21_arc29.dds
+  method: copy
+  source:
+  - name: assets/remastered/arc/map/vs21.arc/JP_vs21_arc29.dds
+- name: remastered/arc/map/vs21.arc/JP_vs21_arc3.dds
+  method: copy
+  source:
+  - name: assets/remastered/arc/map/vs21.arc/JP_vs21_arc3.dds
+- name: remastered/arc/map/vs21.arc/JP_vs21_arc30.dds
+  method: copy
+  source:
+  - name: assets/remastered/arc/map/vs21.arc/JP_vs21_arc30.dds
+- name: remastered/arc/map/vs21.arc/JP_vs21_arc31.dds
+  method: copy
+  source:
+  - name: assets/remastered/arc/map/vs21.arc/JP_vs21_arc31.dds
+- name: remastered/arc/map/vs21.arc/JP_vs21_arc32.dds
+  method: copy
+  source:
+  - name: assets/remastered/arc/map/vs21.arc/JP_vs21_arc32.dds
+- name: remastered/arc/map/vs21.arc/JP_vs21_arc33.dds
+  method: copy
+  source:
+  - name: assets/remastered/arc/map/vs21.arc/JP_vs21_arc33.dds
+- name: remastered/arc/map/vs21.arc/JP_vs21_arc34.dds
+  method: copy
+  source:
+  - name: assets/remastered/arc/map/vs21.arc/JP_vs21_arc34.dds
+- name: remastered/arc/map/vs21.arc/JP_vs21_arc35.dds
+  method: copy
+  source:
+  - name: assets/remastered/arc/map/vs21.arc/JP_vs21_arc35.dds
+- name: remastered/arc/map/vs21.arc/JP_vs21_arc36.dds
+  method: copy
+  source:
+  - name: assets/remastered/arc/map/vs21.arc/JP_vs21_arc36.dds
+- name: remastered/arc/map/vs21.arc/JP_vs21_arc37.dds
+  method: copy
+  source:
+  - name: assets/remastered/arc/map/vs21.arc/JP_vs21_arc37.dds
+- name: remastered/arc/map/vs21.arc/JP_vs21_arc38.dds
+  method: copy
+  source:
+  - name: assets/remastered/arc/map/vs21.arc/JP_vs21_arc38.dds
+- name: remastered/arc/map/vs21.arc/JP_vs21_arc4.dds
+  method: copy
+  source:
+  - name: assets/remastered/arc/map/vs21.arc/JP_vs21_arc4.dds
+- name: remastered/arc/map/vs21.arc/JP_vs21_arc5.dds
+  method: copy
+  source:
+  - name: assets/remastered/arc/map/vs21.arc/JP_vs21_arc5.dds
+- name: remastered/arc/map/vs21.arc/JP_vs21_arc6.dds
+  method: copy
+  source:
+  - name: assets/remastered/arc/map/vs21.arc/JP_vs21_arc6.dds
+- name: remastered/arc/map/vs21.arc/JP_vs21_arc7.dds
+  method: copy
+  source:
+  - name: assets/remastered/arc/map/vs21.arc/JP_vs21_arc7.dds
+- name: remastered/arc/map/vs21.arc/JP_vs21_arc8.dds
+  method: copy
+  source:
+  - name: assets/remastered/arc/map/vs21.arc/JP_vs21_arc8.dds
+- name: remastered/arc/map/vs21.arc/JP_vs21_arc9.dds
+  method: copy
+  source:
+  - name: assets/remastered/arc/map/vs21.arc/JP_vs21_arc9.dds
+- name: arc/map/vs22.arc
+  method: copy
+  source:
+  - name: assets/arc/map/vs22.arc
+- name: remastered/arc/map/vs22.arc/JP_vs22_arc0.dds
+  method: copy
+  source:
+  - name: assets/remastered/arc/map/vs22.arc/JP_vs22_arc0.dds
+- name: remastered/arc/map/vs22.arc/JP_vs22_arc1.dds
+  method: copy
+  source:
+  - name: assets/remastered/arc/map/vs22.arc/JP_vs22_arc1.dds
+- name: remastered/arc/map/vs22.arc/JP_vs22_arc2.dds
+  method: copy
+  source:
+  - name: assets/remastered/arc/map/vs22.arc/JP_vs22_arc2.dds
+- name: remastered/arc/map/vs22.arc/JP_vs22_arc3.dds
+  method: copy
+  source:
+  - name: assets/remastered/arc/map/vs22.arc/JP_vs22_arc3.dds
+- name: remastered/arc/map/vs22.arc/JP_vs22_arc4.dds
+  method: copy
+  source:
+  - name: assets/remastered/arc/map/vs22.arc/JP_vs22_arc4.dds
+- name: remastered/arc/map/vs22.arc/JP_vs22_arc5.dds
+  method: copy
+  source:
+  - name: assets/remastered/arc/map/vs22.arc/JP_vs22_arc5.dds
+- name: remastered/arc/map/vs22.arc/JP_vs22_arc6.dds
+  method: copy
+  source:
+  - name: assets/remastered/arc/map/vs22.arc/JP_vs22_arc6.dds
+- name: arc/map/vs23.arc
+  method: copy
+  source:
+  - name: assets/arc/map/vs23.arc
+- name: remastered/arc/map/vs23.arc/JP_vs23_arc0.dds
+  method: copy
+  source:
+  - name: assets/remastered/arc/map/vs23.arc/JP_vs23_arc0.dds
+- name: remastered/arc/map/vs23.arc/JP_vs23_arc1.dds
+  method: copy
+  source:
+  - name: assets/remastered/arc/map/vs23.arc/JP_vs23_arc1.dds
+- name: remastered/arc/map/vs23.arc/JP_vs23_arc10.dds
+  method: copy
+  source:
+  - name: assets/remastered/arc/map/vs23.arc/JP_vs23_arc10.dds
+- name: remastered/arc/map/vs23.arc/JP_vs23_arc11.dds
+  method: copy
+  source:
+  - name: assets/remastered/arc/map/vs23.arc/JP_vs23_arc11.dds
+- name: remastered/arc/map/vs23.arc/JP_vs23_arc12.dds
+  method: copy
+  source:
+  - name: assets/remastered/arc/map/vs23.arc/JP_vs23_arc12.dds
+- name: remastered/arc/map/vs23.arc/JP_vs23_arc13.dds
+  method: copy
+  source:
+  - name: assets/remastered/arc/map/vs23.arc/JP_vs23_arc13.dds
+- name: remastered/arc/map/vs23.arc/JP_vs23_arc14.dds
+  method: copy
+  source:
+  - name: assets/remastered/arc/map/vs23.arc/JP_vs23_arc14.dds
+- name: remastered/arc/map/vs23.arc/JP_vs23_arc15.dds
+  method: copy
+  source:
+  - name: assets/remastered/arc/map/vs23.arc/JP_vs23_arc15.dds
+- name: remastered/arc/map/vs23.arc/JP_vs23_arc16.dds
+  method: copy
+  source:
+  - name: assets/remastered/arc/map/vs23.arc/JP_vs23_arc16.dds
+- name: remastered/arc/map/vs23.arc/JP_vs23_arc17.dds
+  method: copy
+  source:
+  - name: assets/remastered/arc/map/vs23.arc/JP_vs23_arc17.dds
+- name: remastered/arc/map/vs23.arc/JP_vs23_arc18.dds
+  method: copy
+  source:
+  - name: assets/remastered/arc/map/vs23.arc/JP_vs23_arc18.dds
+- name: remastered/arc/map/vs23.arc/JP_vs23_arc19.dds
+  method: copy
+  source:
+  - name: assets/remastered/arc/map/vs23.arc/JP_vs23_arc19.dds
+- name: remastered/arc/map/vs23.arc/JP_vs23_arc2.dds
+  method: copy
+  source:
+  - name: assets/remastered/arc/map/vs23.arc/JP_vs23_arc2.dds
+- name: remastered/arc/map/vs23.arc/JP_vs23_arc20.dds
+  method: copy
+  source:
+  - name: assets/remastered/arc/map/vs23.arc/JP_vs23_arc20.dds
+- name: remastered/arc/map/vs23.arc/JP_vs23_arc21.dds
+  method: copy
+  source:
+  - name: assets/remastered/arc/map/vs23.arc/JP_vs23_arc21.dds
+- name: remastered/arc/map/vs23.arc/JP_vs23_arc22.dds
+  method: copy
+  source:
+  - name: assets/remastered/arc/map/vs23.arc/JP_vs23_arc22.dds
+- name: remastered/arc/map/vs23.arc/JP_vs23_arc23.dds
+  method: copy
+  source:
+  - name: assets/remastered/arc/map/vs23.arc/JP_vs23_arc23.dds
+- name: remastered/arc/map/vs23.arc/JP_vs23_arc24.dds
+  method: copy
+  source:
+  - name: assets/remastered/arc/map/vs23.arc/JP_vs23_arc24.dds
+- name: remastered/arc/map/vs23.arc/JP_vs23_arc25.dds
+  method: copy
+  source:
+  - name: assets/remastered/arc/map/vs23.arc/JP_vs23_arc25.dds
+- name: remastered/arc/map/vs23.arc/JP_vs23_arc26.dds
+  method: copy
+  source:
+  - name: assets/remastered/arc/map/vs23.arc/JP_vs23_arc26.dds
+- name: remastered/arc/map/vs23.arc/JP_vs23_arc27.dds
+  method: copy
+  source:
+  - name: assets/remastered/arc/map/vs23.arc/JP_vs23_arc27.dds
+- name: remastered/arc/map/vs23.arc/JP_vs23_arc28.dds
+  method: copy
+  source:
+  - name: assets/remastered/arc/map/vs23.arc/JP_vs23_arc28.dds
+- name: remastered/arc/map/vs23.arc/JP_vs23_arc29.dds
+  method: copy
+  source:
+  - name: assets/remastered/arc/map/vs23.arc/JP_vs23_arc29.dds
+- name: remastered/arc/map/vs23.arc/JP_vs23_arc3.dds
+  method: copy
+  source:
+  - name: assets/remastered/arc/map/vs23.arc/JP_vs23_arc3.dds
+- name: remastered/arc/map/vs23.arc/JP_vs23_arc30.dds
+  method: copy
+  source:
+  - name: assets/remastered/arc/map/vs23.arc/JP_vs23_arc30.dds
+- name: remastered/arc/map/vs23.arc/JP_vs23_arc31.dds
+  method: copy
+  source:
+  - name: assets/remastered/arc/map/vs23.arc/JP_vs23_arc31.dds
+- name: remastered/arc/map/vs23.arc/JP_vs23_arc32.dds
+  method: copy
+  source:
+  - name: assets/remastered/arc/map/vs23.arc/JP_vs23_arc32.dds
+- name: remastered/arc/map/vs23.arc/JP_vs23_arc33.dds
+  method: copy
+  source:
+  - name: assets/remastered/arc/map/vs23.arc/JP_vs23_arc33.dds
+- name: remastered/arc/map/vs23.arc/JP_vs23_arc34.dds
+  method: copy
+  source:
+  - name: assets/remastered/arc/map/vs23.arc/JP_vs23_arc34.dds
+- name: remastered/arc/map/vs23.arc/JP_vs23_arc35.dds
+  method: copy
+  source:
+  - name: assets/remastered/arc/map/vs23.arc/JP_vs23_arc35.dds
+- name: remastered/arc/map/vs23.arc/JP_vs23_arc36.dds
+  method: copy
+  source:
+  - name: assets/remastered/arc/map/vs23.arc/JP_vs23_arc36.dds
+- name: remastered/arc/map/vs23.arc/JP_vs23_arc37.dds
+  method: copy
+  source:
+  - name: assets/remastered/arc/map/vs23.arc/JP_vs23_arc37.dds
+- name: remastered/arc/map/vs23.arc/JP_vs23_arc38.dds
+  method: copy
+  source:
+  - name: assets/remastered/arc/map/vs23.arc/JP_vs23_arc38.dds
+- name: remastered/arc/map/vs23.arc/JP_vs23_arc39.dds
+  method: copy
+  source:
+  - name: assets/remastered/arc/map/vs23.arc/JP_vs23_arc39.dds
+- name: remastered/arc/map/vs23.arc/JP_vs23_arc4.dds
+  method: copy
+  source:
+  - name: assets/remastered/arc/map/vs23.arc/JP_vs23_arc4.dds
+- name: remastered/arc/map/vs23.arc/JP_vs23_arc40.dds
+  method: copy
+  source:
+  - name: assets/remastered/arc/map/vs23.arc/JP_vs23_arc40.dds
+- name: remastered/arc/map/vs23.arc/JP_vs23_arc41.dds
+  method: copy
+  source:
+  - name: assets/remastered/arc/map/vs23.arc/JP_vs23_arc41.dds
+- name: remastered/arc/map/vs23.arc/JP_vs23_arc42.dds
+  method: copy
+  source:
+  - name: assets/remastered/arc/map/vs23.arc/JP_vs23_arc42.dds
+- name: remastered/arc/map/vs23.arc/JP_vs23_arc5.dds
+  method: copy
+  source:
+  - name: assets/remastered/arc/map/vs23.arc/JP_vs23_arc5.dds
+- name: remastered/arc/map/vs23.arc/JP_vs23_arc6.dds
+  method: copy
+  source:
+  - name: assets/remastered/arc/map/vs23.arc/JP_vs23_arc6.dds
+- name: remastered/arc/map/vs23.arc/JP_vs23_arc7.dds
+  method: copy
+  source:
+  - name: assets/remastered/arc/map/vs23.arc/JP_vs23_arc7.dds
+- name: remastered/arc/map/vs23.arc/JP_vs23_arc8.dds
+  method: copy
+  source:
+  - name: assets/remastered/arc/map/vs23.arc/JP_vs23_arc8.dds
+- name: remastered/arc/map/vs23.arc/JP_vs23_arc9.dds
+  method: copy
+  source:
+  - name: assets/remastered/arc/map/vs23.arc/JP_vs23_arc9.dds
+- name: arc/map/vs24.arc
+  method: copy
+  source:
+  - name: assets/arc/map/vs24.arc
+- name: remastered/arc/map/vs24.arc/JP_vs24_arc0.dds
+  method: copy
+  source:
+  - name: assets/remastered/arc/map/vs24.arc/JP_vs24_arc0.dds
+- name: remastered/arc/map/vs24.arc/JP_vs24_arc1.dds
+  method: copy
+  source:
+  - name: assets/remastered/arc/map/vs24.arc/JP_vs24_arc1.dds
+- name: remastered/arc/map/vs24.arc/JP_vs24_arc10.dds
+  method: copy
+  source:
+  - name: assets/remastered/arc/map/vs24.arc/JP_vs24_arc10.dds
+- name: remastered/arc/map/vs24.arc/JP_vs24_arc11.dds
+  method: copy
+  source:
+  - name: assets/remastered/arc/map/vs24.arc/JP_vs24_arc11.dds
+- name: remastered/arc/map/vs24.arc/JP_vs24_arc12.dds
+  method: copy
+  source:
+  - name: assets/remastered/arc/map/vs24.arc/JP_vs24_arc12.dds
+- name: remastered/arc/map/vs24.arc/JP_vs24_arc13.dds
+  method: copy
+  source:
+  - name: assets/remastered/arc/map/vs24.arc/JP_vs24_arc13.dds
+- name: remastered/arc/map/vs24.arc/JP_vs24_arc14.dds
+  method: copy
+  source:
+  - name: assets/remastered/arc/map/vs24.arc/JP_vs24_arc14.dds
+- name: remastered/arc/map/vs24.arc/JP_vs24_arc15.dds
+  method: copy
+  source:
+  - name: assets/remastered/arc/map/vs24.arc/JP_vs24_arc15.dds
+- name: remastered/arc/map/vs24.arc/JP_vs24_arc16.dds
+  method: copy
+  source:
+  - name: assets/remastered/arc/map/vs24.arc/JP_vs24_arc16.dds
+- name: remastered/arc/map/vs24.arc/JP_vs24_arc17.dds
+  method: copy
+  source:
+  - name: assets/remastered/arc/map/vs24.arc/JP_vs24_arc17.dds
+- name: remastered/arc/map/vs24.arc/JP_vs24_arc18.dds
+  method: copy
+  source:
+  - name: assets/remastered/arc/map/vs24.arc/JP_vs24_arc18.dds
+- name: remastered/arc/map/vs24.arc/JP_vs24_arc2.dds
+  method: copy
+  source:
+  - name: assets/remastered/arc/map/vs24.arc/JP_vs24_arc2.dds
+- name: remastered/arc/map/vs24.arc/JP_vs24_arc3.dds
+  method: copy
+  source:
+  - name: assets/remastered/arc/map/vs24.arc/JP_vs24_arc3.dds
+- name: remastered/arc/map/vs24.arc/JP_vs24_arc4.dds
+  method: copy
+  source:
+  - name: assets/remastered/arc/map/vs24.arc/JP_vs24_arc4.dds
+- name: remastered/arc/map/vs24.arc/JP_vs24_arc5.dds
+  method: copy
+  source:
+  - name: assets/remastered/arc/map/vs24.arc/JP_vs24_arc5.dds
+- name: remastered/arc/map/vs24.arc/JP_vs24_arc6.dds
+  method: copy
+  source:
+  - name: assets/remastered/arc/map/vs24.arc/JP_vs24_arc6.dds
+- name: remastered/arc/map/vs24.arc/JP_vs24_arc7.dds
+  method: copy
+  source:
+  - name: assets/remastered/arc/map/vs24.arc/JP_vs24_arc7.dds
+- name: remastered/arc/map/vs24.arc/JP_vs24_arc8.dds
+  method: copy
+  source:
+  - name: assets/remastered/arc/map/vs24.arc/JP_vs24_arc8.dds
+- name: remastered/arc/map/vs24.arc/JP_vs24_arc9.dds
+  method: copy
+  source:
+  - name: assets/remastered/arc/map/vs24.arc/JP_vs24_arc9.dds
+- name: arc/map/vs25.arc
+  method: copy
+  source:
+  - name: assets/arc/map/vs25.arc
+- name: remastered/arc/map/vs25.arc/JP_vs25_arc0.dds
+  method: copy
+  source:
+  - name: assets/remastered/arc/map/vs25.arc/JP_vs25_arc0.dds
+- name: remastered/arc/map/vs25.arc/JP_vs25_arc1.dds
+  method: copy
+  source:
+  - name: assets/remastered/arc/map/vs25.arc/JP_vs25_arc1.dds
+- name: remastered/arc/map/vs25.arc/JP_vs25_arc10.dds
+  method: copy
+  source:
+  - name: assets/remastered/arc/map/vs25.arc/JP_vs25_arc10.dds
+- name: remastered/arc/map/vs25.arc/JP_vs25_arc11.dds
+  method: copy
+  source:
+  - name: assets/remastered/arc/map/vs25.arc/JP_vs25_arc11.dds
+- name: remastered/arc/map/vs25.arc/JP_vs25_arc12.dds
+  method: copy
+  source:
+  - name: assets/remastered/arc/map/vs25.arc/JP_vs25_arc12.dds
+- name: remastered/arc/map/vs25.arc/JP_vs25_arc13.dds
+  method: copy
+  source:
+  - name: assets/remastered/arc/map/vs25.arc/JP_vs25_arc13.dds
+- name: remastered/arc/map/vs25.arc/JP_vs25_arc14.dds
+  method: copy
+  source:
+  - name: assets/remastered/arc/map/vs25.arc/JP_vs25_arc14.dds
+- name: remastered/arc/map/vs25.arc/JP_vs25_arc15.dds
+  method: copy
+  source:
+  - name: assets/remastered/arc/map/vs25.arc/JP_vs25_arc15.dds
+- name: remastered/arc/map/vs25.arc/JP_vs25_arc16.dds
+  method: copy
+  source:
+  - name: assets/remastered/arc/map/vs25.arc/JP_vs25_arc16.dds
+- name: remastered/arc/map/vs25.arc/JP_vs25_arc17.dds
+  method: copy
+  source:
+  - name: assets/remastered/arc/map/vs25.arc/JP_vs25_arc17.dds
+- name: remastered/arc/map/vs25.arc/JP_vs25_arc18.dds
+  method: copy
+  source:
+  - name: assets/remastered/arc/map/vs25.arc/JP_vs25_arc18.dds
+- name: remastered/arc/map/vs25.arc/JP_vs25_arc19.dds
+  method: copy
+  source:
+  - name: assets/remastered/arc/map/vs25.arc/JP_vs25_arc19.dds
+- name: remastered/arc/map/vs25.arc/JP_vs25_arc2.dds
+  method: copy
+  source:
+  - name: assets/remastered/arc/map/vs25.arc/JP_vs25_arc2.dds
+- name: remastered/arc/map/vs25.arc/JP_vs25_arc20.dds
+  method: copy
+  source:
+  - name: assets/remastered/arc/map/vs25.arc/JP_vs25_arc20.dds
+- name: remastered/arc/map/vs25.arc/JP_vs25_arc21.dds
+  method: copy
+  source:
+  - name: assets/remastered/arc/map/vs25.arc/JP_vs25_arc21.dds
+- name: remastered/arc/map/vs25.arc/JP_vs25_arc22.dds
+  method: copy
+  source:
+  - name: assets/remastered/arc/map/vs25.arc/JP_vs25_arc22.dds
+- name: remastered/arc/map/vs25.arc/JP_vs25_arc23.dds
+  method: copy
+  source:
+  - name: assets/remastered/arc/map/vs25.arc/JP_vs25_arc23.dds
+- name: remastered/arc/map/vs25.arc/JP_vs25_arc24.dds
+  method: copy
+  source:
+  - name: assets/remastered/arc/map/vs25.arc/JP_vs25_arc24.dds
+- name: remastered/arc/map/vs25.arc/JP_vs25_arc25.dds
+  method: copy
+  source:
+  - name: assets/remastered/arc/map/vs25.arc/JP_vs25_arc25.dds
+- name: remastered/arc/map/vs25.arc/JP_vs25_arc26.dds
+  method: copy
+  source:
+  - name: assets/remastered/arc/map/vs25.arc/JP_vs25_arc26.dds
+- name: remastered/arc/map/vs25.arc/JP_vs25_arc27.dds
+  method: copy
+  source:
+  - name: assets/remastered/arc/map/vs25.arc/JP_vs25_arc27.dds
+- name: remastered/arc/map/vs25.arc/JP_vs25_arc28.dds
+  method: copy
+  source:
+  - name: assets/remastered/arc/map/vs25.arc/JP_vs25_arc28.dds
+- name: remastered/arc/map/vs25.arc/JP_vs25_arc29.dds
+  method: copy
+  source:
+  - name: assets/remastered/arc/map/vs25.arc/JP_vs25_arc29.dds
+- name: remastered/arc/map/vs25.arc/JP_vs25_arc3.dds
+  method: copy
+  source:
+  - name: assets/remastered/arc/map/vs25.arc/JP_vs25_arc3.dds
+- name: remastered/arc/map/vs25.arc/JP_vs25_arc30.dds
+  method: copy
+  source:
+  - name: assets/remastered/arc/map/vs25.arc/JP_vs25_arc30.dds
+- name: remastered/arc/map/vs25.arc/JP_vs25_arc31.dds
+  method: copy
+  source:
+  - name: assets/remastered/arc/map/vs25.arc/JP_vs25_arc31.dds
+- name: remastered/arc/map/vs25.arc/JP_vs25_arc32.dds
+  method: copy
+  source:
+  - name: assets/remastered/arc/map/vs25.arc/JP_vs25_arc32.dds
+- name: remastered/arc/map/vs25.arc/JP_vs25_arc33.dds
+  method: copy
+  source:
+  - name: assets/remastered/arc/map/vs25.arc/JP_vs25_arc33.dds
+- name: remastered/arc/map/vs25.arc/JP_vs25_arc34.dds
+  method: copy
+  source:
+  - name: assets/remastered/arc/map/vs25.arc/JP_vs25_arc34.dds
+- name: remastered/arc/map/vs25.arc/JP_vs25_arc35.dds
+  method: copy
+  source:
+  - name: assets/remastered/arc/map/vs25.arc/JP_vs25_arc35.dds
+- name: remastered/arc/map/vs25.arc/JP_vs25_arc4.dds
+  method: copy
+  source:
+  - name: assets/remastered/arc/map/vs25.arc/JP_vs25_arc4.dds
+- name: remastered/arc/map/vs25.arc/JP_vs25_arc5.dds
+  method: copy
+  source:
+  - name: assets/remastered/arc/map/vs25.arc/JP_vs25_arc5.dds
+- name: remastered/arc/map/vs25.arc/JP_vs25_arc6.dds
+  method: copy
+  source:
+  - name: assets/remastered/arc/map/vs25.arc/JP_vs25_arc6.dds
+- name: remastered/arc/map/vs25.arc/JP_vs25_arc7.dds
+  method: copy
+  source:
+  - name: assets/remastered/arc/map/vs25.arc/JP_vs25_arc7.dds
+- name: remastered/arc/map/vs25.arc/JP_vs25_arc8.dds
+  method: copy
+  source:
+  - name: assets/remastered/arc/map/vs25.arc/JP_vs25_arc8.dds
+- name: remastered/arc/map/vs25.arc/JP_vs25_arc9.dds
+  method: copy
+  source:
+  - name: assets/remastered/arc/map/vs25.arc/JP_vs25_arc9.dds
+- name: remastered/arc/menu/a_cockpit_2.arc/JP_a_cockpit_2_arc0.dds
+  method: copy
+  source:
+  - name: assets/remastered/arc/menu/a_cockpit_2.arc/JP_a_cockpit_2_arc0.dds
+- name: remastered/arc/menu/a_cockpit_2.arc/JP_a_cockpit_2_arc1.dds
+  method: copy
+  source:
+  - name: assets/remastered/arc/menu/a_cockpit_2.arc/JP_a_cockpit_2_arc1.dds
+- name: remastered/arc/menu/a_cockpit_2.arc/JP_a_cockpit_2_arc2.dds
+  method: copy
+  source:
+  - name: assets/remastered/arc/menu/a_cockpit_2.arc/JP_a_cockpit_2_arc2.dds
+- name: remastered/arc/menu/a_cockpit_2.arc/JP_a_cockpit_2_arc7.dds
+  method: copy
+  source:
+  - name: assets/remastered/arc/menu/a_cockpit_2.arc/JP_a_cockpit_2_arc7.dds
+- name: remastered/arc/menu/a_cockpit_2.arc/JP_a_cockpit_2_arc8.dds
+  method: copy
+  source:
+  - name: assets/remastered/arc/menu/a_cockpit_2.arc/JP_a_cockpit_2_arc8.dds
+- name: remastered/arc/menu/a_cockpit_3.arc/JP_a_cockpit_3_arc0.dds
+  method: copy
+  source:
+  - name: assets/remastered/arc/menu/a_cockpit_3.arc/JP_a_cockpit_3_arc0.dds
+- name: remastered/arc/menu/a_cockpit_3.arc/JP_a_cockpit_3_arc1.dds
+  method: copy
+  source:
+  - name: assets/remastered/arc/menu/a_cockpit_3.arc/JP_a_cockpit_3_arc1.dds
+- name: remastered/arc/menu/a_cockpit_4.arc/JP_a_cockpit_4_arc0.dds
+  method: copy
+  source:
+  - name: assets/remastered/arc/menu/a_cockpit_4.arc/JP_a_cockpit_4_arc0.dds
+- name: remastered/arc/menu/a_cockpit_4.arc/JP_a_cockpit_4_arc1.dds
+  method: copy
+  source:
+  - name: assets/remastered/arc/menu/a_cockpit_4.arc/JP_a_cockpit_4_arc1.dds
+- name: remastered/arc/menu/a_cockpit_4.arc/JP_a_cockpit_4_arc7.dds
+  method: copy
+  source:
+  - name: assets/remastered/arc/menu/a_cockpit_4.arc/JP_a_cockpit_4_arc7.dds
+- name: arc/menu/a_menu_00.arc
+  method: copy
+  source:
+  - name: assets/arc/menu/a_menu_00.arc
+- name: remastered/arc/menu/a_menu_00.arc/JP_a_menu_00_arc0.png
+  method: copy
+  source:
+  - name: assets/remastered/arc/menu/a_menu_00.arc/JP_a_menu_00_arc0.png
+- name: arc/menu/a_smpl_aren.arc
+  method: copy
+  source:
+  - name: assets/arc/menu/a_smpl_aren.arc
+- name: remastered/arc/menu/a_smpl_aren.arc/JP_a_smpl_aren_arc0.dds
+  method: copy
+  source:
+  - name: assets/remastered/arc/menu/a_smpl_aren.arc/JP_a_smpl_aren_arc0.dds
+- name: remastered/arc/menu/a_smpl_aren.arc/JP_a_smpl_aren_arc27.dds
+  method: copy
+  source:
+  - name: assets/remastered/arc/menu/a_smpl_aren.arc/JP_a_smpl_aren_arc27.dds
+- name: remastered/arc/menu/a_smpl_aren.arc/JP_a_smpl_aren_arc28.dds
+  method: copy
+  source:
+  - name: assets/remastered/arc/menu/a_smpl_aren.arc/JP_a_smpl_aren_arc28.dds
+- name: remastered/arc/menu/a_smpl_aren.arc/JP_a_smpl_aren_arc29.dds
+  method: copy
+  source:
+  - name: assets/remastered/arc/menu/a_smpl_aren.arc/JP_a_smpl_aren_arc29.dds
+- name: remastered/arc/menu/a_smpl_aren.arc/JP_a_smpl_aren_arc30.dds
+  method: copy
+  source:
+  - name: assets/remastered/arc/menu/a_smpl_aren.arc/JP_a_smpl_aren_arc30.dds
+- name: remastered/arc/menu/a_smpl_aren.arc/JP_a_smpl_aren_arc31.dds
+  method: copy
+  source:
+  - name: assets/remastered/arc/menu/a_smpl_aren.arc/JP_a_smpl_aren_arc31.dds
+- name: remastered/arc/menu/a_smpl_aren.arc/JP_a_smpl_aren_arc32.dds
+  method: copy
+  source:
+  - name: assets/remastered/arc/menu/a_smpl_aren.arc/JP_a_smpl_aren_arc32.dds
+- name: remastered/arc/menu/a_smpl_aren.arc/JP_a_smpl_aren_arc33.dds
+  method: copy
+  source:
+  - name: assets/remastered/arc/menu/a_smpl_aren.arc/JP_a_smpl_aren_arc33.dds
+- name: remastered/arc/menu/a_smpl_aren.arc/JP_a_smpl_aren_arc34.dds
+  method: copy
+  source:
+  - name: assets/remastered/arc/menu/a_smpl_aren.arc/JP_a_smpl_aren_arc34.dds
+- name: remastered/arc/menu/a_smpl_aren.arc/JP_a_smpl_aren_arc35.dds
+  method: copy
+  source:
+  - name: assets/remastered/arc/menu/a_smpl_aren.arc/JP_a_smpl_aren_arc35.dds
+- name: remastered/arc/menu/a_smpl_aren.arc/JP_a_smpl_aren_arc36.dds
+  method: copy
+  source:
+  - name: assets/remastered/arc/menu/a_smpl_aren.arc/JP_a_smpl_aren_arc36.dds
+- name: remastered/arc/menu/a_smpl_top.arc/JP_a_smpl_top_arc1.dds
+  method: copy
+  source:
+  - name: assets/remastered/arc/menu/a_smpl_top.arc/JP_a_smpl_top_arc1.dds
+- name: arc/menu/camp.arc
+  method: copy
+  source:
+  - name: assets/arc/menu/camp.arc
+- name: arc/pc/p10lobby.arc
+  method: copy
+  source:
+  - name: assets/arc/pc/p10lobby.arc
+- name: remastered/arc/pc/p10lobby.arc/JP_p10lobby_arc0.dds
+  method: copy
+  source:
+  - name: assets/remastered/arc/pc/p10lobby.arc/JP_p10lobby_arc0.dds
+- name: remastered/arc/pc/p10lobby.arc/JP_p10lobby_arc2.dds
+  method: copy
+  source:
+  - name: assets/remastered/arc/pc/p10lobby.arc/JP_p10lobby_arc2.dds
+- name: remastered/arc/pc/p10lobby.arc/JP_p10lobby_arc7.dds
+  method: copy
+  source:
+  - name: assets/remastered/arc/pc/p10lobby.arc/JP_p10lobby_arc7.dds
+- name: arc/preset/vs/vs01ex.arc
+  method: copy
+  source:
+  - name: assets/arc/preset/vs/vs01ex.arc
+- name: arc/preset/vs/vs21ex.arc
+  method: copy
+  source:
+  - name: assets/arc/preset/vs/vs21ex.arc
+- name: arc/preset/vs/vs22ex.arc
+  method: copy
+  source:
+  - name: assets/arc/preset/vs/vs22ex.arc
+- name: arc/preset/vs/vs23ex.arc
+  method: copy
+  source:
+  - name: assets/arc/preset/vs/vs23ex.arc
+- name: arc/preset/vs/vs24ex.arc
+  method: copy
+  source:
+  - name: assets/arc/preset/vs/vs24ex.arc
+- name: arc/preset/vs/vs25ex.arc
+  method: copy
+  source:
+  - name: assets/arc/preset/vs/vs25ex.arc
+- name: arc/system/common.arc
+  method: copy
+  source:
+  - name: assets/arc/system/common.arc
+- name: arc/system/common_vs.arc
+  method: copy
+  source:
+  - name: assets/arc/system/common_vs.arc
+- name: remastered/arc/system/common_vs.arc/JP_common_vs_arc1.dds
+  method: copy
+  source:
+  - name: assets/remastered/arc/system/common_vs.arc/JP_common_vs_arc1.dds
+- name: remastered/arc/system/common_vs.arc/JP_common_vs_arc2.dds
+  method: copy
+  source:
+  - name: assets/remastered/arc/system/common_vs.arc/JP_common_vs_arc2.dds
+- name: remastered/arc/system/common_vs.arc/JP_common_vs_arc3.dds
+  method: copy
+  source:
+  - name: assets/remastered/arc/system/common_vs.arc/JP_common_vs_arc3.dds
+- name: arc_de/boss/b01ex00.arc
+  method: copy
+  source:
+  - name: assets/arc_de/boss/b01ex00.arc
+- name: remastered/arc_de/boss/b01ex00.arc/GR_b01ex00_arc0.dds
+  method: copy
+  source:
+  - name: assets/remastered/arc_de/boss/b01ex00.arc/GR_b01ex00_arc0.dds
+- name: arc_de/boss/b12ex00.arc
+  method: copy
+  source:
+  - name: assets/arc_de/boss/b12ex00.arc
+- name: remastered/arc_de/boss/b12ex00.arc/GR_b12ex00_arc0.dds
+  method: copy
+  source:
+  - name: assets/remastered/arc_de/boss/b12ex00.arc/GR_b12ex00_arc0.dds
+- name: arc_de/boss/b20ex00.arc
+  method: copy
+  source:
+  - name: assets/arc_de/boss/b20ex00.arc
+- name: remastered/arc_de/boss/b20ex00.arc/GR_b20ex00_arc0.dds
+  method: copy
+  source:
+  - name: assets/remastered/arc_de/boss/b20ex00.arc/GR_b20ex00_arc0.dds
+- name: arc_de/boss/b80ex01.arc
+  method: copy
+  source:
+  - name: assets/arc_de/boss/b80ex01.arc
+- name: remastered/arc_de/boss/b80ex01.arc/GR_b80ex01_arc0.dds
+  method: copy
+  source:
+  - name: assets/remastered/arc_de/boss/b80ex01.arc/GR_b80ex01_arc0.dds
+- name: arc_de/boss/b80ex02.arc
+  method: copy
+  source:
+  - name: assets/arc_de/boss/b80ex02.arc
+- name: remastered/arc_de/boss/b80ex02.arc/GR_b80ex02_arc0.dds
+  method: copy
+  source:
+  - name: assets/remastered/arc_de/boss/b80ex02.arc/GR_b80ex02_arc0.dds
+- name: remastered/arc_de/menu/a_cockpit_2.arc/GR_a_cockpit_2_arc0.dds
+  method: copy
+  source:
+  - name: assets/remastered/arc_de/menu/a_cockpit_2.arc/GR_a_cockpit_2_arc0.dds
+- name: remastered/arc_de/menu/a_cockpit_2.arc/GR_a_cockpit_2_arc1.dds
+  method: copy
+  source:
+  - name: assets/remastered/arc_de/menu/a_cockpit_2.arc/GR_a_cockpit_2_arc1.dds
+- name: remastered/arc_de/menu/a_cockpit_2.arc/GR_a_cockpit_2_arc2.dds
+  method: copy
+  source:
+  - name: assets/remastered/arc_de/menu/a_cockpit_2.arc/GR_a_cockpit_2_arc2.dds
+- name: remastered/arc_de/menu/a_cockpit_2.arc/GR_a_cockpit_2_arc7.dds
+  method: copy
+  source:
+  - name: assets/remastered/arc_de/menu/a_cockpit_2.arc/GR_a_cockpit_2_arc7.dds
+- name: remastered/arc_de/menu/a_cockpit_2.arc/GR_a_cockpit_2_arc8.dds
+  method: copy
+  source:
+  - name: assets/remastered/arc_de/menu/a_cockpit_2.arc/GR_a_cockpit_2_arc8.dds
+- name: remastered/arc_de/menu/a_cockpit_3.arc/GR_a_cockpit_3_arc0.dds
+  method: copy
+  source:
+  - name: assets/remastered/arc_de/menu/a_cockpit_3.arc/GR_a_cockpit_3_arc0.dds
+- name: remastered/arc_de/menu/a_cockpit_3.arc/GR_a_cockpit_3_arc1.dds
+  method: copy
+  source:
+  - name: assets/remastered/arc_de/menu/a_cockpit_3.arc/GR_a_cockpit_3_arc1.dds
+- name: remastered/arc_de/menu/a_cockpit_4.arc/GR_a_cockpit_4_arc0.dds
+  method: copy
+  source:
+  - name: assets/remastered/arc_de/menu/a_cockpit_4.arc/GR_a_cockpit_4_arc0.dds
+- name: remastered/arc_de/menu/a_cockpit_4.arc/GR_a_cockpit_4_arc1.dds
+  method: copy
+  source:
+  - name: assets/remastered/arc_de/menu/a_cockpit_4.arc/GR_a_cockpit_4_arc1.dds
+- name: remastered/arc_de/menu/a_cockpit_4.arc/GR_a_cockpit_4_arc7.dds
+  method: copy
+  source:
+  - name: assets/remastered/arc_de/menu/a_cockpit_4.arc/GR_a_cockpit_4_arc7.dds
+- name: arc_de/menu/a_menu_00.arc
+  method: copy
+  source:
+  - name: assets/arc_de/menu/a_menu_00.arc
+- name: remastered/arc_de/menu/a_menu_00.arc/GR_a_menu_00_arc0.png
+  method: copy
+  source:
+  - name: assets/remastered/arc_de/menu/a_menu_00.arc/GR_a_menu_00_arc0.png
+- name: arc_de/menu/camp.arc
+  method: copy
+  source:
+  - name: assets/arc_de/menu/camp.arc
+- name: arc_de/pc/p10lobby.arc
+  method: copy
+  source:
+  - name: assets/arc_de/pc/p10lobby.arc
+- name: remastered/arc_de/pc/p10lobby.arc/GR_p10lobby_arc1.dds
+  method: copy
+  source:
+  - name: assets/remastered/arc_de/pc/p10lobby.arc/GR_p10lobby_arc1.dds
+- name: remastered/arc_de/pc/p10lobby.arc/GR_p10lobby_arc7.dds
+  method: copy
+  source:
+  - name: assets/remastered/arc_de/pc/p10lobby.arc/GR_p10lobby_arc7.dds
+- name: remastered/arc_de/pc/p10lobby.arc/GR_p10lobby_arc9.dds
+  method: copy
+  source:
+  - name: assets/remastered/arc_de/pc/p10lobby.arc/GR_p10lobby_arc9.dds
+- name: arc_en/boss/b01ex00.arc
+  method: copy
+  source:
+  - name: assets/arc_en/boss/b01ex00.arc
+- name: remastered/arc_en/boss/b01ex00.arc/US_b01ex00_arc0.dds
+  method: copy
+  source:
+  - name: assets/remastered/arc_en/boss/b01ex00.arc/US_b01ex00_arc0.dds
+- name: arc_en/boss/b12ex00.arc
+  method: copy
+  source:
+  - name: assets/arc_en/boss/b12ex00.arc
+- name: remastered/arc_en/boss/b12ex00.arc/US_b12ex00_arc0.dds
+  method: copy
+  source:
+  - name: assets/remastered/arc_en/boss/b12ex00.arc/US_b12ex00_arc0.dds
+- name: arc_en/boss/b20ex00.arc
+  method: copy
+  source:
+  - name: assets/arc_en/boss/b20ex00.arc
+- name: remastered/arc_en/boss/b20ex00.arc/US_b20ex00_arc0.dds
+  method: copy
+  source:
+  - name: assets/remastered/arc_en/boss/b20ex00.arc/US_b20ex00_arc0.dds
+- name: arc_en/boss/b80ex01.arc
+  method: copy
+  source:
+  - name: assets/arc_en/boss/b80ex01.arc
+- name: remastered/arc_en/boss/b80ex01.arc/US_b80ex01_arc0.dds
+  method: copy
+  source:
+  - name: assets/remastered/arc_en/boss/b80ex01.arc/US_b80ex01_arc0.dds
+- name: arc_en/boss/b80ex02.arc
+  method: copy
+  source:
+  - name: assets/arc_en/boss/b80ex02.arc
+- name: remastered/arc_en/boss/b80ex02.arc/US_b80ex02_arc0.dds
+  method: copy
+  source:
+  - name: assets/remastered/arc_en/boss/b80ex02.arc/US_b80ex02_arc0.dds
+- name: remastered/arc_en/menu/a_area_tm2.arc/US_a_area_tm2_arc0.dds
+  method: copy
+  source:
+  - name: assets/remastered/arc_en/menu/a_area_tm2.arc/US_a_area_tm2_arc0.dds
+- name: remastered/arc_en/menu/a_cockpit_2.arc/US_a_cockpit_2_arc0.dds
+  method: copy
+  source:
+  - name: assets/remastered/arc_en/menu/a_cockpit_2.arc/US_a_cockpit_2_arc0.dds
+- name: remastered/arc_en/menu/a_cockpit_2.arc/US_a_cockpit_2_arc1.dds
+  method: copy
+  source:
+  - name: assets/remastered/arc_en/menu/a_cockpit_2.arc/US_a_cockpit_2_arc1.dds
+- name: remastered/arc_en/menu/a_cockpit_2.arc/US_a_cockpit_2_arc6.dds
+  method: copy
+  source:
+  - name: assets/remastered/arc_en/menu/a_cockpit_2.arc/US_a_cockpit_2_arc6.dds
+- name: remastered/arc_en/menu/a_cockpit_2.arc/US_a_cockpit_2_arc7.dds
+  method: copy
+  source:
+  - name: assets/remastered/arc_en/menu/a_cockpit_2.arc/US_a_cockpit_2_arc7.dds
+- name: remastered/arc_en/menu/a_cockpit_2.arc/US_a_cockpit_2_arc8.dds
+  method: copy
+  source:
+  - name: assets/remastered/arc_en/menu/a_cockpit_2.arc/US_a_cockpit_2_arc8.dds
+- name: remastered/arc_en/menu/a_cockpit_3.arc/US_a_cockpit_3_arc0.dds
+  method: copy
+  source:
+  - name: assets/remastered/arc_en/menu/a_cockpit_3.arc/US_a_cockpit_3_arc0.dds
+- name: remastered/arc_en/menu/a_cockpit_3.arc/US_a_cockpit_3_arc1.dds
+  method: copy
+  source:
+  - name: assets/remastered/arc_en/menu/a_cockpit_3.arc/US_a_cockpit_3_arc1.dds
+- name: remastered/arc_en/menu/a_cockpit_4.arc/US_a_cockpit_4_arc0.dds
+  method: copy
+  source:
+  - name: assets/remastered/arc_en/menu/a_cockpit_4.arc/US_a_cockpit_4_arc0.dds
+- name: remastered/arc_en/menu/a_cockpit_4.arc/US_a_cockpit_4_arc6.dds
+  method: copy
+  source:
+  - name: assets/remastered/arc_en/menu/a_cockpit_4.arc/US_a_cockpit_4_arc6.dds
+- name: remastered/arc_en/menu/a_cockpit_4.arc/US_a_cockpit_4_arc7.dds
+  method: copy
+  source:
+  - name: assets/remastered/arc_en/menu/a_cockpit_4.arc/US_a_cockpit_4_arc7.dds
+- name: arc_en/menu/a_menu_00.arc
+  method: copy
+  source:
+  - name: assets/arc_en/menu/a_menu_00.arc
+- name: remastered/arc_en/menu/a_menu_00.arc/US_a_menu_00_arc0.png
+  method: copy
+  source:
+  - name: assets/remastered/arc_en/menu/a_menu_00.arc/US_a_menu_00_arc0.png
+- name: arc_en/menu/camp.arc
+  method: copy
+  source:
+  - name: assets/arc_en/menu/camp.arc
+- name: arc_en/pc/p10lobby.arc
+  method: copy
+  source:
+  - name: assets/arc_en/pc/p10lobby.arc
+- name: remastered/arc_en/pc/p10lobby.arc/US_p10lobby_arc12.dds
+  method: copy
+  source:
+  - name: assets/remastered/arc_en/pc/p10lobby.arc/US_p10lobby_arc12.dds
+- name: remastered/arc_en/pc/p10lobby.arc/US_p10lobby_arc4.dds
+  method: copy
+  source:
+  - name: assets/remastered/arc_en/pc/p10lobby.arc/US_p10lobby_arc4.dds
+- name: remastered/arc_en/pc/p10lobby.arc/US_p10lobby_arc6.dds
+  method: copy
+  source:
+  - name: assets/remastered/arc_en/pc/p10lobby.arc/US_p10lobby_arc6.dds
+- name: arc_es/boss/b01ex00.arc
+  method: copy
+  source:
+  - name: assets/arc_es/boss/b01ex00.arc
+- name: remastered/arc_es/boss/b01ex00.arc/SP_b01ex00_arc0.dds
+  method: copy
+  source:
+  - name: assets/remastered/arc_es/boss/b01ex00.arc/SP_b01ex00_arc0.dds
+- name: arc_es/boss/b12ex00.arc
+  method: copy
+  source:
+  - name: assets/arc_es/boss/b12ex00.arc
+- name: remastered/arc_es/boss/b12ex00.arc/SP_b12ex00_arc0.dds
+  method: copy
+  source:
+  - name: assets/remastered/arc_es/boss/b12ex00.arc/SP_b12ex00_arc0.dds
+- name: arc_es/boss/b20ex00.arc
+  method: copy
+  source:
+  - name: assets/arc_es/boss/b20ex00.arc
+- name: remastered/arc_es/boss/b20ex00.arc/SP_b20ex00_arc0.dds
+  method: copy
+  source:
+  - name: assets/remastered/arc_es/boss/b20ex00.arc/SP_b20ex00_arc0.dds
+- name: arc_es/boss/b80ex01.arc
+  method: copy
+  source:
+  - name: assets/arc_es/boss/b80ex01.arc
+- name: remastered/arc_es/boss/b80ex01.arc/SP_b80ex01_arc0.dds
+  method: copy
+  source:
+  - name: assets/remastered/arc_es/boss/b80ex01.arc/SP_b80ex01_arc0.dds
+- name: arc_es/boss/b80ex02.arc
+  method: copy
+  source:
+  - name: assets/arc_es/boss/b80ex02.arc
+- name: remastered/arc_es/boss/b80ex02.arc/SP_b80ex02_arc0.dds
+  method: copy
+  source:
+  - name: assets/remastered/arc_es/boss/b80ex02.arc/SP_b80ex02_arc0.dds
+- name: remastered/arc_es/menu/a_cockpit_2.arc/SP_a_cockpit_2_arc0.dds
+  method: copy
+  source:
+  - name: assets/remastered/arc_es/menu/a_cockpit_2.arc/SP_a_cockpit_2_arc0.dds
+- name: remastered/arc_es/menu/a_cockpit_2.arc/SP_a_cockpit_2_arc1.dds
+  method: copy
+  source:
+  - name: assets/remastered/arc_es/menu/a_cockpit_2.arc/SP_a_cockpit_2_arc1.dds
+- name: remastered/arc_es/menu/a_cockpit_2.arc/SP_a_cockpit_2_arc2.dds
+  method: copy
+  source:
+  - name: assets/remastered/arc_es/menu/a_cockpit_2.arc/SP_a_cockpit_2_arc2.dds
+- name: remastered/arc_es/menu/a_cockpit_2.arc/SP_a_cockpit_2_arc7.dds
+  method: copy
+  source:
+  - name: assets/remastered/arc_es/menu/a_cockpit_2.arc/SP_a_cockpit_2_arc7.dds
+- name: remastered/arc_es/menu/a_cockpit_2.arc/SP_a_cockpit_2_arc8.dds
+  method: copy
+  source:
+  - name: assets/remastered/arc_es/menu/a_cockpit_2.arc/SP_a_cockpit_2_arc8.dds
+- name: remastered/arc_es/menu/a_cockpit_3.arc/SP_a_cockpit_3_arc0.dds
+  method: copy
+  source:
+  - name: assets/remastered/arc_es/menu/a_cockpit_3.arc/SP_a_cockpit_3_arc0.dds
+- name: remastered/arc_es/menu/a_cockpit_3.arc/SP_a_cockpit_3_arc1.dds
+  method: copy
+  source:
+  - name: assets/remastered/arc_es/menu/a_cockpit_3.arc/SP_a_cockpit_3_arc1.dds
+- name: remastered/arc_es/menu/a_cockpit_4.arc/SP_a_cockpit_4_arc0.dds
+  method: copy
+  source:
+  - name: assets/remastered/arc_es/menu/a_cockpit_4.arc/SP_a_cockpit_4_arc0.dds
+- name: remastered/arc_es/menu/a_cockpit_4.arc/SP_a_cockpit_4_arc6.dds
+  method: copy
+  source:
+  - name: assets/remastered/arc_es/menu/a_cockpit_4.arc/SP_a_cockpit_4_arc6.dds
+- name: remastered/arc_es/menu/a_cockpit_4.arc/SP_a_cockpit_4_arc7.dds
+  method: copy
+  source:
+  - name: assets/remastered/arc_es/menu/a_cockpit_4.arc/SP_a_cockpit_4_arc7.dds
+- name: arc_es/menu/a_menu_00.arc
+  method: copy
+  source:
+  - name: assets/arc_es/menu/a_menu_00.arc
+- name: remastered/arc_es/menu/a_menu_00.arc/SP_a_menu_00_arc0.png
+  method: copy
+  source:
+  - name: assets/remastered/arc_es/menu/a_menu_00.arc/SP_a_menu_00_arc0.png
+- name: arc_es/menu/camp.arc
+  method: copy
+  source:
+  - name: assets/arc_es/menu/camp.arc
+- name: arc_es/pc/p10lobby.arc
+  method: copy
+  source:
+  - name: assets/arc_es/pc/p10lobby.arc
+- name: remastered/arc_es/pc/p10lobby.arc/SP_p10lobby_arc0.dds
+  method: copy
+  source:
+  - name: assets/remastered/arc_es/pc/p10lobby.arc/SP_p10lobby_arc0.dds
+- name: remastered/arc_es/pc/p10lobby.arc/SP_p10lobby_arc6.dds
+  method: copy
+  source:
+  - name: assets/remastered/arc_es/pc/p10lobby.arc/SP_p10lobby_arc6.dds
+- name: remastered/arc_es/pc/p10lobby.arc/SP_p10lobby_arc7.dds
+  method: copy
+  source:
+  - name: assets/remastered/arc_es/pc/p10lobby.arc/SP_p10lobby_arc7.dds
+- name: arc_fr/boss/b01ex00.arc
+  method: copy
+  source:
+  - name: assets/arc_fr/boss/b01ex00.arc
+- name: remastered/arc_fr/boss/b01ex00.arc/FR_b01ex00_arc0.dds
+  method: copy
+  source:
+  - name: assets/remastered/arc_fr/boss/b01ex00.arc/FR_b01ex00_arc0.dds
+- name: arc_fr/boss/b12ex00.arc
+  method: copy
+  source:
+  - name: assets/arc_fr/boss/b12ex00.arc
+- name: remastered/arc_fr/boss/b12ex00.arc/FR_b12ex00_arc0.dds
+  method: copy
+  source:
+  - name: assets/remastered/arc_fr/boss/b12ex00.arc/FR_b12ex00_arc0.dds
+- name: arc_fr/boss/b20ex00.arc
+  method: copy
+  source:
+  - name: assets/arc_fr/boss/b20ex00.arc
+- name: remastered/arc_fr/boss/b20ex00.arc/FR_b20ex00_arc0.dds
+  method: copy
+  source:
+  - name: assets/remastered/arc_fr/boss/b20ex00.arc/FR_b20ex00_arc0.dds
+- name: arc_fr/boss/b80ex01.arc
+  method: copy
+  source:
+  - name: assets/arc_fr/boss/b80ex01.arc
+- name: remastered/arc_fr/boss/b80ex01.arc/FR_b80ex01_arc0.dds
+  method: copy
+  source:
+  - name: assets/remastered/arc_fr/boss/b80ex01.arc/FR_b80ex01_arc0.dds
+- name: arc_fr/boss/b80ex02.arc
+  method: copy
+  source:
+  - name: assets/arc_fr/boss/b80ex02.arc
+- name: remastered/arc_fr/boss/b80ex02.arc/FR_b80ex02_arc0.dds
+  method: copy
+  source:
+  - name: assets/remastered/arc_fr/boss/b80ex02.arc/FR_b80ex02_arc0.dds
+- name: remastered/arc_fr/menu/a_cockpit_2.arc/FR_a_cockpit_2_arc0.dds
+  method: copy
+  source:
+  - name: assets/remastered/arc_fr/menu/a_cockpit_2.arc/FR_a_cockpit_2_arc0.dds
+- name: remastered/arc_fr/menu/a_cockpit_2.arc/FR_a_cockpit_2_arc1.dds
+  method: copy
+  source:
+  - name: assets/remastered/arc_fr/menu/a_cockpit_2.arc/FR_a_cockpit_2_arc1.dds
+- name: remastered/arc_fr/menu/a_cockpit_2.arc/FR_a_cockpit_2_arc2.dds
+  method: copy
+  source:
+  - name: assets/remastered/arc_fr/menu/a_cockpit_2.arc/FR_a_cockpit_2_arc2.dds
+- name: remastered/arc_fr/menu/a_cockpit_2.arc/FR_a_cockpit_2_arc3.dds
+  method: copy
+  source:
+  - name: assets/remastered/arc_fr/menu/a_cockpit_2.arc/FR_a_cockpit_2_arc3.dds
+- name: remastered/arc_fr/menu/a_cockpit_2.arc/FR_a_cockpit_2_arc4.dds
+  method: copy
+  source:
+  - name: assets/remastered/arc_fr/menu/a_cockpit_2.arc/FR_a_cockpit_2_arc4.dds
+- name: remastered/arc_fr/menu/a_cockpit_3.arc/FR_a_cockpit_3_arc0.dds
+  method: copy
+  source:
+  - name: assets/remastered/arc_fr/menu/a_cockpit_3.arc/FR_a_cockpit_3_arc0.dds
+- name: remastered/arc_fr/menu/a_cockpit_3.arc/FR_a_cockpit_3_arc1.dds
+  method: copy
+  source:
+  - name: assets/remastered/arc_fr/menu/a_cockpit_3.arc/FR_a_cockpit_3_arc1.dds
+- name: remastered/arc_fr/menu/a_cockpit_4.arc/FR_a_cockpit_4_arc5.dds
+  method: copy
+  source:
+  - name: assets/remastered/arc_fr/menu/a_cockpit_4.arc/FR_a_cockpit_4_arc5.dds
+- name: remastered/arc_fr/menu/a_cockpit_4.arc/FR_a_cockpit_4_arc6.dds
+  method: copy
+  source:
+  - name: assets/remastered/arc_fr/menu/a_cockpit_4.arc/FR_a_cockpit_4_arc6.dds
+- name: remastered/arc_fr/menu/a_cockpit_4.arc/FR_a_cockpit_4_arc7.dds
+  method: copy
+  source:
+  - name: assets/remastered/arc_fr/menu/a_cockpit_4.arc/FR_a_cockpit_4_arc7.dds
+- name: arc_fr/menu/a_menu_00.arc
+  method: copy
+  source:
+  - name: assets/arc_fr/menu/a_menu_00.arc
+- name: remastered/arc_fr/menu/a_menu_00.arc/FR_a_menu_00_arc0.png
+  method: copy
+  source:
+  - name: assets/remastered/arc_fr/menu/a_menu_00.arc/FR_a_menu_00_arc0.png
+- name: arc_fr/menu/camp.arc
+  method: copy
+  source:
+  - name: assets/arc_fr/menu/camp.arc
+- name: arc_fr/pc/p10lobby.arc
+  method: copy
+  source:
+  - name: assets/arc_fr/pc/p10lobby.arc
+- name: remastered/arc_fr/pc/p10lobby.arc/FR_p10lobby_arc12.dds
+  method: copy
+  source:
+  - name: assets/remastered/arc_fr/pc/p10lobby.arc/FR_p10lobby_arc12.dds
+- name: remastered/arc_fr/pc/p10lobby.arc/FR_p10lobby_arc4.dds
+  method: copy
+  source:
+  - name: assets/remastered/arc_fr/pc/p10lobby.arc/FR_p10lobby_arc4.dds
+- name: remastered/arc_fr/pc/p10lobby.arc/FR_p10lobby_arc6.dds
+  method: copy
+  source:
+  - name: assets/remastered/arc_fr/pc/p10lobby.arc/FR_p10lobby_arc6.dds
+- name: arc_it/boss/b01ex00.arc
+  method: copy
+  source:
+  - name: assets/arc_it/boss/b01ex00.arc
+- name: remastered/arc_it/boss/b01ex00.arc/IT_b01ex00_arc0.dds
+  method: copy
+  source:
+  - name: assets/remastered/arc_it/boss/b01ex00.arc/IT_b01ex00_arc0.dds
+- name: arc_it/boss/b12ex00.arc
+  method: copy
+  source:
+  - name: assets/arc_it/boss/b12ex00.arc
+- name: remastered/arc_it/boss/b12ex00.arc/IT_b12ex00_arc0.dds
+  method: copy
+  source:
+  - name: assets/remastered/arc_it/boss/b12ex00.arc/IT_b12ex00_arc0.dds
+- name: arc_it/boss/b20ex00.arc
+  method: copy
+  source:
+  - name: assets/arc_it/boss/b20ex00.arc
+- name: remastered/arc_it/boss/b20ex00.arc/IT_b20ex00_arc0.dds
+  method: copy
+  source:
+  - name: assets/remastered/arc_it/boss/b20ex00.arc/IT_b20ex00_arc0.dds
+- name: arc_it/boss/b80ex01.arc
+  method: copy
+  source:
+  - name: assets/arc_it/boss/b80ex01.arc
+- name: remastered/arc_it/boss/b80ex01.arc/IT_b80ex01_arc0.dds
+  method: copy
+  source:
+  - name: assets/remastered/arc_it/boss/b80ex01.arc/IT_b80ex01_arc0.dds
+- name: arc_it/boss/b80ex02.arc
+  method: copy
+  source:
+  - name: assets/arc_it/boss/b80ex02.arc
+- name: remastered/arc_it/boss/b80ex02.arc/IT_b80ex02_arc0.dds
+  method: copy
+  source:
+  - name: assets/remastered/arc_it/boss/b80ex02.arc/IT_b80ex02_arc0.dds
+- name: remastered/arc_it/menu/a_cockpit_2.arc/IT_a_cockpit_2_arc0.dds
+  method: copy
+  source:
+  - name: assets/remastered/arc_it/menu/a_cockpit_2.arc/IT_a_cockpit_2_arc0.dds
+- name: remastered/arc_it/menu/a_cockpit_2.arc/IT_a_cockpit_2_arc1.dds
+  method: copy
+  source:
+  - name: assets/remastered/arc_it/menu/a_cockpit_2.arc/IT_a_cockpit_2_arc1.dds
+- name: remastered/arc_it/menu/a_cockpit_2.arc/IT_a_cockpit_2_arc2.dds
+  method: copy
+  source:
+  - name: assets/remastered/arc_it/menu/a_cockpit_2.arc/IT_a_cockpit_2_arc2.dds
+- name: remastered/arc_it/menu/a_cockpit_2.arc/IT_a_cockpit_2_arc3.dds
+  method: copy
+  source:
+  - name: assets/remastered/arc_it/menu/a_cockpit_2.arc/IT_a_cockpit_2_arc3.dds
+- name: remastered/arc_it/menu/a_cockpit_2.arc/IT_a_cockpit_2_arc8.dds
+  method: copy
+  source:
+  - name: assets/remastered/arc_it/menu/a_cockpit_2.arc/IT_a_cockpit_2_arc8.dds
+- name: remastered/arc_it/menu/a_cockpit_3.arc/IT_a_cockpit_3_arc0.dds
+  method: copy
+  source:
+  - name: assets/remastered/arc_it/menu/a_cockpit_3.arc/IT_a_cockpit_3_arc0.dds
+- name: remastered/arc_it/menu/a_cockpit_3.arc/IT_a_cockpit_3_arc1.dds
+  method: copy
+  source:
+  - name: assets/remastered/arc_it/menu/a_cockpit_3.arc/IT_a_cockpit_3_arc1.dds
+- name: remastered/arc_it/menu/a_cockpit_4.arc/IT_a_cockpit_4_arc5.dds
+  method: copy
+  source:
+  - name: assets/remastered/arc_it/menu/a_cockpit_4.arc/IT_a_cockpit_4_arc5.dds
+- name: remastered/arc_it/menu/a_cockpit_4.arc/IT_a_cockpit_4_arc6.dds
+  method: copy
+  source:
+  - name: assets/remastered/arc_it/menu/a_cockpit_4.arc/IT_a_cockpit_4_arc6.dds
+- name: remastered/arc_it/menu/a_cockpit_4.arc/IT_a_cockpit_4_arc7.dds
+  method: copy
+  source:
+  - name: assets/remastered/arc_it/menu/a_cockpit_4.arc/IT_a_cockpit_4_arc7.dds
+- name: arc_it/menu/a_menu_00.arc
+  method: copy
+  source:
+  - name: assets/arc_it/menu/a_menu_00.arc
+- name: remastered/arc_it/menu/a_menu_00.arc/IT_a_menu_00_arc0.png
+  method: copy
+  source:
+  - name: assets/remastered/arc_it/menu/a_menu_00.arc/IT_a_menu_00_arc0.png
+- name: arc_it/menu/camp.arc
+  method: copy
+  source:
+  - name: assets/arc_it/menu/camp.arc
+- name: arc_it/pc/p10lobby.arc
+  method: copy
+  source:
+  - name: assets/arc_it/pc/p10lobby.arc
+- name: remastered/arc_it/pc/p10lobby.arc/IT_p10lobby_arc1.dds
+  method: copy
+  source:
+  - name: assets/remastered/arc_it/pc/p10lobby.arc/IT_p10lobby_arc1.dds
+- name: remastered/arc_it/pc/p10lobby.arc/IT_p10lobby_arc2.dds
+  method: copy
+  source:
+  - name: assets/remastered/arc_it/pc/p10lobby.arc/IT_p10lobby_arc2.dds
+- name: remastered/arc_it/pc/p10lobby.arc/IT_p10lobby_arc9.dds
+  method: copy
+  source:
+  - name: assets/remastered/arc_it/pc/p10lobby.arc/IT_p10lobby_arc9.dds
+- name: lua/b01ex00.lub
+  method: copy
+  source:
+  - name: assets/lua/b01ex00.lub
+- name: lua/b01vs00.lub
+  method: copy
+  source:
+  - name: assets/lua/b01vs00.lub
+- name: lua/b12ex00.lub
+  method: copy
+  source:
+  - name: assets/lua/b12ex00.lub
+- name: lua/b20ex00.lub
+  method: copy
+  source:
+  - name: assets/lua/b20ex00.lub
+- name: lua/b60.lub
+  method: copy
+  source:
+  - name: assets/lua/b60.lub
+- name: message/de/network/CTvs200.ctd
+  method: copy
+  source:
+  - name: assets/message/de/network/CTvs200.ctd
+- name: message/en/network/CTvs200.ctd
+  method: copy
+  source:
+  - name: assets/message/en/network/CTvs200.ctd
+- name: message/es/network/CTvs200.ctd
+  method: copy
+  source:
+  - name: assets/message/es/network/CTvs200.ctd
+- name: message/fr/network/CTvs200.ctd
+  method: copy
+  source:
+  - name: assets/message/fr/network/CTvs200.ctd
+- name: message/it/network/CTvs200.ctd
+  method: copy
+  source:
+  - name: assets/message/it/network/CTvs200.ctd
+- name: sound/win/bgm/131genei.win32.scd
+  method: copy
+  source:
+  - name: assets/sound/win/bgm/131genei.win32.scd
+- name: sound/win/bgm/132sephi.win32.scd
+  method: copy
+  source:
+  - name: assets/sound/win/bgm/132sephi.win32.scd
+- name: sound/win/bgm/133xmas.win32.scd
+  method: copy
+  source:
+  - name: assets/sound/win/bgm/133xmas.win32.scd
+- name: sound/win/se/act/se0493.win32.scd
+  method: copy
+  source:
+  - name: assets/sound/win/se/act/se0493.win32.scd
+- name: sound/win/se/act/se0494.win32.scd
+  method: copy
+  source:
+  - name: assets/sound/win/se/act/se0494.win32.scd
+- name: sound/win/voice/en/battle/vo0195.win32.scd
+  method: copy
+  source:
+  - name: assets/sound/win/voice/en/battle/vo0195.win32.scd
+- name: sound/win/voice/en/battle/vo0196.win32.scd
+  method: copy
+  source:
+  - name: assets/sound/win/voice/en/battle/vo0196.win32.scd
