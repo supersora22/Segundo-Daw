@@ -1,0 +1,9 @@
+# An enemy like any other, presented as a boss.
+name: The Big Bruiser
+name es: El gran Bruiser
+map: Skull Rock
+stars: 1
+level: 8
+round: Flood x3
+round: Bruiser, Flood x2
+scene Bruiser: maton.scene

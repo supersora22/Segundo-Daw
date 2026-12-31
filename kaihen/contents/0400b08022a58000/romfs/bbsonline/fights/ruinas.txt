@@ -1,8 +1,15 @@
+# The Arena in a place of the story.
 name: Ruins
 name es: Ruinas
-map: 28
-level: 20
+map: Old Ruins
 stars: 3
-round: m01 x4, m03 x2
-round: m02 x3 / m04 x3
-files: B38B85E100CEEEE1
+level: 20
+arena level: 10                  # Who has less can see it in the list, and not play it.
+map picture: ruinas.png          # What the list shows. The boss is one of the Arena's: his own.
+boss music: Vanitas Remnant      # Another song than his.
+round: Flood x4, Bruiser x2
+round: Scrapper x3 then Red Hot Chili x3
+round: The Unknown
+map Old Ruins: 63
+files: 4CF2402CB1BACAA9
+pictures: 956bfdf4

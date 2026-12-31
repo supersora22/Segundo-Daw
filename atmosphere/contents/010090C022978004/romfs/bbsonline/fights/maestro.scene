@@ -1,0 +1,22 @@
+# How The Other Master comes in: eight seconds, 30 frames each. Metres from him: x to his left,
+# y up, z in front of him.
+scene 240
+hidden                                                     # Not before the scene.
+
+# From a white light, and there he is: from below and afar, coming nearer. His song starts.
+  0 white 25
+  0 camera boss 0 0.4 5 sees 0 1.2 0 angle 35
+  0 music
+ 60 moves 0 1.5 2.2 sees 0 1.6 0
+
+# His face, going round it.
+ 61 camera boss 1.6 1.7 0.8 sees 0 1.6 0 angle 40
+120 moves 1.1 1.7 1.2
+
+# He tries his keyblade.
+121 camera boss -3 0.5 4 sees 0 1.2 0 angle 45 tilt 8
+125 plays combo
+195 moves -2 0.9 3
+
+# And over the shoulder of each player, who sees their own.
+196 camera player 0.9 1.9 -2.6 sees 0 1.2 6 angle 55

@@ -1,0 +1,8 @@
+# Any enemy can have a scene. Five seconds; metres from the first Bruiser: x to its left, y up,
+# z in front of it.
+scene 150
+faces 90
+  0 camera boss 4 0.4 4 sees 0 1.3 0 angle 45              # From below: it looks bigger.
+ 75 moves 1.5 1 3.4 sees 0 1.7 0
+ 76 camera boss 0 4.5 -4.5 sees 0 1.2 2 angle 60           # From behind it.
+149 moves 0 3.4 -3.6 sees 0 1.2 3

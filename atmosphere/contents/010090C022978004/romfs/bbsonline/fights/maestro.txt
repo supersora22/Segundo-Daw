@@ -1,9 +1,10 @@
+# A boss of the story, and how he fights here: no files of the game's.
 name: The Other Master
 name es: El otro maestro
-map: 27
+map: Arena
 stars: 5
 level: 20
-music: 41
-round: m01 x4
-round: b21ex00
-files: DE452144F618112D
+round: Flood x4
+round: Master Eraqus
+script Master Eraqus: maestro.lua
+scene Master Eraqus: maestro.scene    # Written here, with its cameras. Without this line, his own.
