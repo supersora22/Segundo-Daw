@@ -1099,6 +1099,174 @@ assets:
   method: copy
   source:
   - name: assets/remastered/arc/menu/a_menu_00.arc/JP_a_menu_00_arc0.png
+- name: arc/menu/ar_b40ex00.arc
+  method: copy
+  source:
+  - name: assets/arc/menu/ar_b40ex00.arc
+- name: arc/menu/ar_m01.arc
+  method: copy
+  source:
+  - name: assets/arc/menu/ar_m01.arc
+- name: arc/menu/ar_m02.arc
+  method: copy
+  source:
+  - name: assets/arc/menu/ar_m02.arc
+- name: arc/menu/ar_m03.arc
+  method: copy
+  source:
+  - name: assets/arc/menu/ar_m03.arc
+- name: arc/menu/ar_m04.arc
+  method: copy
+  source:
+  - name: assets/arc/menu/ar_m04.arc
+- name: arc/menu/ar_m05.arc
+  method: copy
+  source:
+  - name: assets/arc/menu/ar_m05.arc
+- name: arc/menu/ar_m06.arc
+  method: copy
+  source:
+  - name: assets/arc/menu/ar_m06.arc
+- name: arc/menu/ar_m07.arc
+  method: copy
+  source:
+  - name: assets/arc/menu/ar_m07.arc
+- name: arc/menu/ar_m09.arc
+  method: copy
+  source:
+  - name: assets/arc/menu/ar_m09.arc
+- name: arc/menu/ar_m10.arc
+  method: copy
+  source:
+  - name: assets/arc/menu/ar_m10.arc
+- name: arc/menu/ar_m12.arc
+  method: copy
+  source:
+  - name: assets/arc/menu/ar_m12.arc
+- name: arc/menu/ar_m13.arc
+  method: copy
+  source:
+  - name: assets/arc/menu/ar_m13.arc
+- name: arc/menu/ar_m14.arc
+  method: copy
+  source:
+  - name: assets/arc/menu/ar_m14.arc
+- name: arc/menu/ar_m15.arc
+  method: copy
+  source:
+  - name: assets/arc/menu/ar_m15.arc
+- name: arc/menu/ar_m16.arc
+  method: copy
+  source:
+  - name: assets/arc/menu/ar_m16.arc
+- name: arc/menu/ar_m17.arc
+  method: copy
+  source:
+  - name: assets/arc/menu/ar_m17.arc
+- name: arc/menu/ar_m18.arc
+  method: copy
+  source:
+  - name: assets/arc/menu/ar_m18.arc
+- name: arc/menu/ar_m19.arc
+  method: copy
+  source:
+  - name: assets/arc/menu/ar_m19.arc
+- name: arc/menu/ar_m20.arc
+  method: copy
+  source:
+  - name: assets/arc/menu/ar_m20.arc
+- name: arc/menu/ar_m21.arc
+  method: copy
+  source:
+  - name: assets/arc/menu/ar_m21.arc
+- name: arc/menu/ar_m22.arc
+  method: copy
+  source:
+  - name: assets/arc/menu/ar_m22.arc
+- name: remastered/arc/menu/ar_b40ex00.arc/ar_b40ex00-tm2-0.dds
+  method: copy
+  source:
+  - name: assets/remastered/arc/menu/ar_b40ex00.arc/ar_b40ex00-tm2-0.dds
+- name: remastered/arc/menu/ar_m01.arc/ar_m01-tm2-0.dds
+  method: copy
+  source:
+  - name: assets/remastered/arc/menu/ar_m01.arc/ar_m01-tm2-0.dds
+- name: remastered/arc/menu/ar_m02.arc/ar_m02-tm2-0.dds
+  method: copy
+  source:
+  - name: assets/remastered/arc/menu/ar_m02.arc/ar_m02-tm2-0.dds
+- name: remastered/arc/menu/ar_m03.arc/ar_m03-tm2-0.dds
+  method: copy
+  source:
+  - name: assets/remastered/arc/menu/ar_m03.arc/ar_m03-tm2-0.dds
+- name: remastered/arc/menu/ar_m04.arc/ar_m04-tm2-0.dds
+  method: copy
+  source:
+  - name: assets/remastered/arc/menu/ar_m04.arc/ar_m04-tm2-0.dds
+- name: remastered/arc/menu/ar_m05.arc/ar_m05-tm2-0.dds
+  method: copy
+  source:
+  - name: assets/remastered/arc/menu/ar_m05.arc/ar_m05-tm2-0.dds
+- name: remastered/arc/menu/ar_m06.arc/ar_m06-tm2-0.dds
+  method: copy
+  source:
+  - name: assets/remastered/arc/menu/ar_m06.arc/ar_m06-tm2-0.dds
+- name: remastered/arc/menu/ar_m07.arc/ar_m07-tm2-0.dds
+  method: copy
+  source:
+  - name: assets/remastered/arc/menu/ar_m07.arc/ar_m07-tm2-0.dds
+- name: remastered/arc/menu/ar_m09.arc/ar_m09-tm2-0.dds
+  method: copy
+  source:
+  - name: assets/remastered/arc/menu/ar_m09.arc/ar_m09-tm2-0.dds
+- name: remastered/arc/menu/ar_m10.arc/ar_m10-tm2-0.dds
+  method: copy
+  source:
+  - name: assets/remastered/arc/menu/ar_m10.arc/ar_m10-tm2-0.dds
+- name: remastered/arc/menu/ar_m12.arc/ar_m12-tm2-0.dds
+  method: copy
+  source:
+  - name: assets/remastered/arc/menu/ar_m12.arc/ar_m12-tm2-0.dds
+- name: remastered/arc/menu/ar_m13.arc/ar_m13-tm2-0.dds
+  method: copy
+  source:
+  - name: assets/remastered/arc/menu/ar_m13.arc/ar_m13-tm2-0.dds
+- name: remastered/arc/menu/ar_m14.arc/ar_m14-tm2-0.dds
+  method: copy
+  source:
+  - name: assets/remastered/arc/menu/ar_m14.arc/ar_m14-tm2-0.dds
+- name: remastered/arc/menu/ar_m15.arc/ar_m15-tm2-0.dds
+  method: copy
+  source:
+  - name: assets/remastered/arc/menu/ar_m15.arc/ar_m15-tm2-0.dds
+- name: remastered/arc/menu/ar_m16.arc/ar_m16-tm2-0.dds
+  method: copy
+  source:
+  - name: assets/remastered/arc/menu/ar_m16.arc/ar_m16-tm2-0.dds
+- name: remastered/arc/menu/ar_m17.arc/ar_m17-tm2-0.dds
+  method: copy
+  source:
+  - name: assets/remastered/arc/menu/ar_m17.arc/ar_m17-tm2-0.dds
+- name: remastered/arc/menu/ar_m18.arc/ar_m18-tm2-0.dds
+  method: copy
+  source:
+  - name: assets/remastered/arc/menu/ar_m18.arc/ar_m18-tm2-0.dds
+- name: remastered/arc/menu/ar_m19.arc/ar_m19-tm2-0.dds
+  method: copy
+  source:
+  - name: assets/remastered/arc/menu/ar_m19.arc/ar_m19-tm2-0.dds
+- name: remastered/arc/menu/ar_m20.arc/ar_m20-tm2-0.dds
+  method: copy
+  source:
+  - name: assets/remastered/arc/menu/ar_m20.arc/ar_m20-tm2-0.dds
+- name: remastered/arc/menu/ar_m21.arc/ar_m21-tm2-0.dds
+  method: copy
+  source:
+  - name: assets/remastered/arc/menu/ar_m21.arc/ar_m21-tm2-0.dds
+- name: remastered/arc/menu/ar_m22.arc/ar_m22-tm2-0.dds
+  method: copy
+  source:
+  - name: assets/remastered/arc/menu/ar_m22.arc/ar_m22-tm2-0.dds
 - name: arc/menu/a_smpl_aren.arc
   method: copy
   source:
