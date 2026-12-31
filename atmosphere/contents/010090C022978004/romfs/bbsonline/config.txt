@@ -1,5 +1,0 @@
-server=212.227.76.27
-port=27501
-relay_host=212.227.76.27
-relay_port=27501
-native_duel_bridge=1
