@@ -1,0 +1,9 @@
+name: The Other Master
+name es: El otro maestro
+map: 27
+stars: 5
+level: 20
+music: 41
+round: m01 x4
+round: b21ex00
+files: DE452144F618112D
