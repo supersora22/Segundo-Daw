@@ -1,0 +1,309 @@
+title: Sephiroth, as a fight of his own
+originalAuthor: Yokimitsuro
+description: Test of a boss that Birth by Sleep has not got. It needs Mirage Arena Reborn.
+game: bbs
+assets:
+- name: arc/boss/b28ex.arc
+  method: copy
+  source:
+  - name: assets/arc/boss/b28ex.arc
+- name: arc/boss/b28ex02.arc
+  method: copy
+  source:
+  - name: assets/arc/boss/b28ex02.arc
+- name: arc/boss/b28ex02d.arc
+  method: copy
+  source:
+  - name: assets/arc/boss/b28ex02d.arc
+- name: arc/map/vs77.arc
+  method: copy
+  source:
+  - name: assets/arc/map/vs77.arc
+- name: arc/preset/vs/vs77ex.arc
+  method: copy
+  source:
+  - name: assets/arc/preset/vs/vs77ex.arc
+- name: arc_de/boss/b28ex02.arc
+  method: copy
+  source:
+  - name: assets/arc_de/boss/b28ex02.arc
+- name: arc_en/boss/b28ex02.arc
+  method: copy
+  source:
+  - name: assets/arc_en/boss/b28ex02.arc
+- name: arc_es/boss/b28ex02.arc
+  method: copy
+  source:
+  - name: assets/arc_es/boss/b28ex02.arc
+- name: arc_fr/boss/b28ex02.arc
+  method: copy
+  source:
+  - name: assets/arc_fr/boss/b28ex02.arc
+- name: arc_it/boss/b28ex02.arc
+  method: copy
+  source:
+  - name: assets/arc_it/boss/b28ex02.arc
+- name: fights/sefirot.txt
+  method: copy
+  source:
+  - name: assets/fights/sefirot.txt
+- name: fights/sephiroth.scene
+  method: copy
+  source:
+  - name: assets/fights/sephiroth.scene
+- name: lua/b28ex02.lub
+  method: copy
+  source:
+  - name: assets/lua/b28ex02.lub
+- name: remastered/arc/boss/b28ex02.arc/b28vs00m-tm2-0.dds
+  method: copy
+  source:
+  - name: assets/remastered/arc/boss/b28ex02.arc/b28vs00m-tm2-0.dds
+- name: remastered/arc/boss/b28ex02d.arc/JP_b28ex00d_arc0.dds
+  method: copy
+  source:
+  - name: assets/remastered/arc/boss/b28ex02d.arc/JP_b28ex00d_arc0.dds
+- name: remastered/arc/boss/b28ex02d.arc/b28ex02-pmo-1.dds
+  method: copy
+  source:
+  - name: assets/remastered/arc/boss/b28ex02d.arc/b28ex02-pmo-1.dds
+- name: remastered/arc/boss/b28ex02d.arc/b28ex02-pmo-10.dds
+  method: copy
+  source:
+  - name: assets/remastered/arc/boss/b28ex02d.arc/b28ex02-pmo-10.dds
+- name: remastered/arc/boss/b28ex02d.arc/b28ex02-pmo-11.dds
+  method: copy
+  source:
+  - name: assets/remastered/arc/boss/b28ex02d.arc/b28ex02-pmo-11.dds
+- name: remastered/arc/boss/b28ex02d.arc/b28ex02-pmo-12.dds
+  method: copy
+  source:
+  - name: assets/remastered/arc/boss/b28ex02d.arc/b28ex02-pmo-12.dds
+- name: remastered/arc/boss/b28ex02d.arc/b28ex02-pmo-13.dds
+  method: copy
+  source:
+  - name: assets/remastered/arc/boss/b28ex02d.arc/b28ex02-pmo-13.dds
+- name: remastered/arc/boss/b28ex02d.arc/b28ex02-pmo-14.dds
+  method: copy
+  source:
+  - name: assets/remastered/arc/boss/b28ex02d.arc/b28ex02-pmo-14.dds
+- name: remastered/arc/boss/b28ex02d.arc/b28ex02-pmo-15.dds
+  method: copy
+  source:
+  - name: assets/remastered/arc/boss/b28ex02d.arc/b28ex02-pmo-15.dds
+- name: remastered/arc/boss/b28ex02d.arc/b28ex02-pmo-16.dds
+  method: copy
+  source:
+  - name: assets/remastered/arc/boss/b28ex02d.arc/b28ex02-pmo-16.dds
+- name: remastered/arc/boss/b28ex02d.arc/b28ex02-pmo-17.dds
+  method: copy
+  source:
+  - name: assets/remastered/arc/boss/b28ex02d.arc/b28ex02-pmo-17.dds
+- name: remastered/arc/boss/b28ex02d.arc/b28ex02-pmo-18.dds
+  method: copy
+  source:
+  - name: assets/remastered/arc/boss/b28ex02d.arc/b28ex02-pmo-18.dds
+- name: remastered/arc/boss/b28ex02d.arc/b28ex02-pmo-19.dds
+  method: copy
+  source:
+  - name: assets/remastered/arc/boss/b28ex02d.arc/b28ex02-pmo-19.dds
+- name: remastered/arc/boss/b28ex02d.arc/b28ex02-pmo-2.dds
+  method: copy
+  source:
+  - name: assets/remastered/arc/boss/b28ex02d.arc/b28ex02-pmo-2.dds
+- name: remastered/arc/boss/b28ex02d.arc/b28ex02-pmo-20.dds
+  method: copy
+  source:
+  - name: assets/remastered/arc/boss/b28ex02d.arc/b28ex02-pmo-20.dds
+- name: remastered/arc/boss/b28ex02d.arc/b28ex02-pmo-3.dds
+  method: copy
+  source:
+  - name: assets/remastered/arc/boss/b28ex02d.arc/b28ex02-pmo-3.dds
+- name: remastered/arc/boss/b28ex02d.arc/b28ex02-pmo-4.dds
+  method: copy
+  source:
+  - name: assets/remastered/arc/boss/b28ex02d.arc/b28ex02-pmo-4.dds
+- name: remastered/arc/boss/b28ex02d.arc/b28ex02-pmo-5.dds
+  method: copy
+  source:
+  - name: assets/remastered/arc/boss/b28ex02d.arc/b28ex02-pmo-5.dds
+- name: remastered/arc/boss/b28ex02d.arc/b28ex02-pmo-6.dds
+  method: copy
+  source:
+  - name: assets/remastered/arc/boss/b28ex02d.arc/b28ex02-pmo-6.dds
+- name: remastered/arc/boss/b28ex02d.arc/b28ex02-pmo-7.dds
+  method: copy
+  source:
+  - name: assets/remastered/arc/boss/b28ex02d.arc/b28ex02-pmo-7.dds
+- name: remastered/arc/boss/b28ex02d.arc/b28ex02-pmo-8.dds
+  method: copy
+  source:
+  - name: assets/remastered/arc/boss/b28ex02d.arc/b28ex02-pmo-8.dds
+- name: remastered/arc/boss/b28ex02d.arc/b28ex02-pmo-9.dds
+  method: copy
+  source:
+  - name: assets/remastered/arc/boss/b28ex02d.arc/b28ex02-pmo-9.dds
+- name: remastered/arc/map/vs77.arc/a_he_006_00-fep-35.dds
+  method: copy
+  source:
+  - name: assets/remastered/arc/map/vs77.arc/a_he_006_00-fep-35.dds
+- name: remastered/arc/map/vs77.arc/vs_25-pmp-0.dds
+  method: copy
+  source:
+  - name: assets/remastered/arc/map/vs77.arc/vs_25-pmp-0.dds
+- name: remastered/arc/map/vs77.arc/vs_25-pmp-1.dds
+  method: copy
+  source:
+  - name: assets/remastered/arc/map/vs77.arc/vs_25-pmp-1.dds
+- name: remastered/arc/map/vs77.arc/vs_25-pmp-10.dds
+  method: copy
+  source:
+  - name: assets/remastered/arc/map/vs77.arc/vs_25-pmp-10.dds
+- name: remastered/arc/map/vs77.arc/vs_25-pmp-11.dds
+  method: copy
+  source:
+  - name: assets/remastered/arc/map/vs77.arc/vs_25-pmp-11.dds
+- name: remastered/arc/map/vs77.arc/vs_25-pmp-12.dds
+  method: copy
+  source:
+  - name: assets/remastered/arc/map/vs77.arc/vs_25-pmp-12.dds
+- name: remastered/arc/map/vs77.arc/vs_25-pmp-13.dds
+  method: copy
+  source:
+  - name: assets/remastered/arc/map/vs77.arc/vs_25-pmp-13.dds
+- name: remastered/arc/map/vs77.arc/vs_25-pmp-14.dds
+  method: copy
+  source:
+  - name: assets/remastered/arc/map/vs77.arc/vs_25-pmp-14.dds
+- name: remastered/arc/map/vs77.arc/vs_25-pmp-15.dds
+  method: copy
+  source:
+  - name: assets/remastered/arc/map/vs77.arc/vs_25-pmp-15.dds
+- name: remastered/arc/map/vs77.arc/vs_25-pmp-16.dds
+  method: copy
+  source:
+  - name: assets/remastered/arc/map/vs77.arc/vs_25-pmp-16.dds
+- name: remastered/arc/map/vs77.arc/vs_25-pmp-17.dds
+  method: copy
+  source:
+  - name: assets/remastered/arc/map/vs77.arc/vs_25-pmp-17.dds
+- name: remastered/arc/map/vs77.arc/vs_25-pmp-18.dds
+  method: copy
+  source:
+  - name: assets/remastered/arc/map/vs77.arc/vs_25-pmp-18.dds
+- name: remastered/arc/map/vs77.arc/vs_25-pmp-19.dds
+  method: copy
+  source:
+  - name: assets/remastered/arc/map/vs77.arc/vs_25-pmp-19.dds
+- name: remastered/arc/map/vs77.arc/vs_25-pmp-2.dds
+  method: copy
+  source:
+  - name: assets/remastered/arc/map/vs77.arc/vs_25-pmp-2.dds
+- name: remastered/arc/map/vs77.arc/vs_25-pmp-20.dds
+  method: copy
+  source:
+  - name: assets/remastered/arc/map/vs77.arc/vs_25-pmp-20.dds
+- name: remastered/arc/map/vs77.arc/vs_25-pmp-21.dds
+  method: copy
+  source:
+  - name: assets/remastered/arc/map/vs77.arc/vs_25-pmp-21.dds
+- name: remastered/arc/map/vs77.arc/vs_25-pmp-22.dds
+  method: copy
+  source:
+  - name: assets/remastered/arc/map/vs77.arc/vs_25-pmp-22.dds
+- name: remastered/arc/map/vs77.arc/vs_25-pmp-23.dds
+  method: copy
+  source:
+  - name: assets/remastered/arc/map/vs77.arc/vs_25-pmp-23.dds
+- name: remastered/arc/map/vs77.arc/vs_25-pmp-24.dds
+  method: copy
+  source:
+  - name: assets/remastered/arc/map/vs77.arc/vs_25-pmp-24.dds
+- name: remastered/arc/map/vs77.arc/vs_25-pmp-25.dds
+  method: copy
+  source:
+  - name: assets/remastered/arc/map/vs77.arc/vs_25-pmp-25.dds
+- name: remastered/arc/map/vs77.arc/vs_25-pmp-26.dds
+  method: copy
+  source:
+  - name: assets/remastered/arc/map/vs77.arc/vs_25-pmp-26.dds
+- name: remastered/arc/map/vs77.arc/vs_25-pmp-27.dds
+  method: copy
+  source:
+  - name: assets/remastered/arc/map/vs77.arc/vs_25-pmp-27.dds
+- name: remastered/arc/map/vs77.arc/vs_25-pmp-28.dds
+  method: copy
+  source:
+  - name: assets/remastered/arc/map/vs77.arc/vs_25-pmp-28.dds
+- name: remastered/arc/map/vs77.arc/vs_25-pmp-29.dds
+  method: copy
+  source:
+  - name: assets/remastered/arc/map/vs77.arc/vs_25-pmp-29.dds
+- name: remastered/arc/map/vs77.arc/vs_25-pmp-3.dds
+  method: copy
+  source:
+  - name: assets/remastered/arc/map/vs77.arc/vs_25-pmp-3.dds
+- name: remastered/arc/map/vs77.arc/vs_25-pmp-30.dds
+  method: copy
+  source:
+  - name: assets/remastered/arc/map/vs77.arc/vs_25-pmp-30.dds
+- name: remastered/arc/map/vs77.arc/vs_25-pmp-31.dds
+  method: copy
+  source:
+  - name: assets/remastered/arc/map/vs77.arc/vs_25-pmp-31.dds
+- name: remastered/arc/map/vs77.arc/vs_25-pmp-32.dds
+  method: copy
+  source:
+  - name: assets/remastered/arc/map/vs77.arc/vs_25-pmp-32.dds
+- name: remastered/arc/map/vs77.arc/vs_25-pmp-33.dds
+  method: copy
+  source:
+  - name: assets/remastered/arc/map/vs77.arc/vs_25-pmp-33.dds
+- name: remastered/arc/map/vs77.arc/vs_25-pmp-34.dds
+  method: copy
+  source:
+  - name: assets/remastered/arc/map/vs77.arc/vs_25-pmp-34.dds
+- name: remastered/arc/map/vs77.arc/vs_25-pmp-4.dds
+  method: copy
+  source:
+  - name: assets/remastered/arc/map/vs77.arc/vs_25-pmp-4.dds
+- name: remastered/arc/map/vs77.arc/vs_25-pmp-5.dds
+  method: copy
+  source:
+  - name: assets/remastered/arc/map/vs77.arc/vs_25-pmp-5.dds
+- name: remastered/arc/map/vs77.arc/vs_25-pmp-6.dds
+  method: copy
+  source:
+  - name: assets/remastered/arc/map/vs77.arc/vs_25-pmp-6.dds
+- name: remastered/arc/map/vs77.arc/vs_25-pmp-7.dds
+  method: copy
+  source:
+  - name: assets/remastered/arc/map/vs77.arc/vs_25-pmp-7.dds
+- name: remastered/arc/map/vs77.arc/vs_25-pmp-8.dds
+  method: copy
+  source:
+  - name: assets/remastered/arc/map/vs77.arc/vs_25-pmp-8.dds
+- name: remastered/arc/map/vs77.arc/vs_25-pmp-9.dds
+  method: copy
+  source:
+  - name: assets/remastered/arc/map/vs77.arc/vs_25-pmp-9.dds
+- name: remastered/arc_de/boss/b28ex02.arc/b28vs00m-tm2-0.dds
+  method: copy
+  source:
+  - name: assets/remastered/arc_de/boss/b28ex02.arc/b28vs00m-tm2-0.dds
+- name: remastered/arc_en/boss/b28ex02.arc/b28vs00m-tm2-0.dds
+  method: copy
+  source:
+  - name: assets/remastered/arc_en/boss/b28ex02.arc/b28vs00m-tm2-0.dds
+- name: remastered/arc_es/boss/b28ex02.arc/b28vs00m-tm2-0.dds
+  method: copy
+  source:
+  - name: assets/remastered/arc_es/boss/b28ex02.arc/b28vs00m-tm2-0.dds
+- name: remastered/arc_fr/boss/b28ex02.arc/b28vs00m-tm2-0.dds
+  method: copy
+  source:
+  - name: assets/remastered/arc_fr/boss/b28ex02.arc/b28vs00m-tm2-0.dds
+- name: remastered/arc_it/boss/b28ex02.arc/b28vs00m-tm2-0.dds
+  method: copy
+  source:
+  - name: assets/remastered/arc_it/boss/b28ex02.arc/b28vs00m-tm2-0.dds

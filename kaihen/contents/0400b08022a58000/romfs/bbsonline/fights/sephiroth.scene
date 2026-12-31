@@ -1,0 +1,35 @@
+# The scene that presents Sephiroth: how long it is and where he stands in it, then what goes
+# along with it, by frame, 30 a second. All that a line can be:
+#   hidden                           he is not seen until it starts
+#   60 music                         the song of his round, silent until then
+#   60 sound 504881                  a sound of any bank that is loaded: bank * 1024 + sound
+#   60 white 20                      all white, and back in 20 frames
+#   effects he_007 he00_05b          the ones of kh1fx it uses: its own, its room's
+#   60 spawn 0 x y z                 an effect, and "60 end 0" or "60 drop 0" to end it
+#   60 over 0 0.35                   nobody within the last 0.65 of its distance covers it
+#   60 room 0 x y z                  one of its room's, which stays for the fight
+# With cameras of your own ("0 camera boss ...") the scene of his files is not used, and
+# "stands" goes away: fightkit.py scene writes one like that.
+scene 1384
+stands 0 0.2 -1 0
+effects he_007 he00_05b xa_ex_3000 he00_05
+hidden
+4 sound 504881
+81 spawn 0 0.000 25.000 -1.000
+114 sound 504882
+221 drop 0
+221 spawn 1 0.000 25.000 -1.000
+224 sound 504883
+254 spawn 2 0.000 0.200 -1.000
+334 drop 2
+334 spawn 3 0.000 0.200 -1.000
+334 over 3 0.35
+380 end 3
+488 sound 504884
+488 sound 504888
+699 sound 504885
+699 sound 504889
+830 music 132
+920 sound 504886
+1126 sound 504887
+1346 room 0 0.000 0.000 0.000

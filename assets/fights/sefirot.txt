@@ -1,0 +1,14 @@
+# A boss that the game has not got: his model, his moves, his sounds and his own script.
+name: The One-Winged Angel
+name es: El ángel de una sola ala
+map: Dark Coliseum
+stars: 5
+level: 19
+boss picture: Sephiroth          # Those of the mod's own fight against him.
+map picture: 25
+boss music: 132                  # It starts when he does: "music", in sephiroth.scene.
+round: Sephiroth
+scene Sephiroth: sephiroth.scene
+map Dark Coliseum: 77
+boss Sephiroth: b28ex02
+files: BDCD24E0A8A064F5

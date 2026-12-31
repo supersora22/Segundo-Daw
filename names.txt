@@ -1,0 +1,2 @@
+boss Sephiroth: b28ex02
+map Dark Coliseum: 77
