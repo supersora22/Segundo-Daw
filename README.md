@@ -1,61 +1,85 @@
-# Segundo-Daw
+# Mirage Arena Reborn for Nintendo Switch
 
-Apuntes, ejercicios y actividades del 2º curso del CFGS de **Desarrollo de Aplicaciones Web** (Kursaal, 2025-2027).
+![Mirage Arena Reborn](preview.png)
 
----
+Online multiplayer for the Mirage Arena of **Kingdom Hearts Birth by Sleep Final Mix**, on the native
+Switch version of KINGDOM HEARTS HD 1.5+2.5 ReMIX. It uses the same servers as the PC version, so
+Switch and PC players can play together.
 
-## Estructura
+This branch (`nswitch-mod`) only has the Switch version. The PC version is in the `main` branch.
 
-```bash
-Segundo-Daw/
-├── Desarrollo Cliente/
-│   ├── 1.4. Particularidades de la programación de guiones (scripts) y sus ventajas y desventajas sobre la programación tradicional/
-│   ├── 1.5. Verificación de los mecanismos de integración de los lenguajes de marcas con los lenguajes de programación de clientes Web/
-│   │   └── mi_proyecto/
-│   │       ├── css/
-│   │       └── js/
-│   ├── 1.6. Reconocimiento y evaluación de las herramientas de programación y prueba sobre clientes Web/
-│   └── Unidad 2_ Sintaxis del Lenguaje JavaScript/
-│       ├── 2.1. Selección de un lenguaje de programación de clientes Web/
-│       ├── 2.2. Utilización de los distintos tipos de variables y operadores disponibles en el lenguaje/
-│       ├── 2.3/
-│       ├── 2.4. Conversiones entre distintos tipos de datos/
-│       └── 2.5. Mecanismos de decisión/
-└── diseño/
-    └── Puerto/
-```
+> **Unofficial fan project.** Not affiliated with, authorized or endorsed by Square Enix, Disney or
+> Nintendo. You need your own legal copy of the game.
+>
+> **It needs a console with custom firmware (Atmosphere), and going online with one can get it banned
+> by Nintendo.** Use it at your own risk.
 
----
+## Installation
 
-## Asignaturas
+You need [**OpenKH-NX**](https://github.com/supersora22/OpenKH-NX) 0.7.1 or later on the console.
 
-| Asignatura | Carpeta | Contenido |
-|---|---|---|
-| Desarrollo web en entorno cliente (DWEC) | `Desarrollo Cliente/` | JavaScript: sintaxis del lenguaje, tipos de variables, operadores, ámbitos, conversiones y mecanismos de decisión. Criterios 1.4 – 1.6 y Unidad 2. |
-| Diseño de interfaces web (DIWEB) | `diseño/` | HTML y CSS: listas, tablas, esquemas semánticos y el trabajo inicial de puerto. |
+1. With the game closed: if you had this mod copied by hand, delete it from the SD card first. In
+   `/atmosphere/contents/010090C022978004`, the files `exefs/subsdk2` and `exefs/subsdk3` and, in `romfs`,
+   `bbs_first`, `bbs_third` and `bbs_fourth` (`.hed` and `.pkg`), `bbsonline`, `kh1fx` and `Switch`; and the
+   folder `/atmosphere/exefs_patches/BBS Arena`.
+2. Hold **R** on the icon of KINGDOM HEARTS until the homebrew menu appears, and open OpenKH-NX. The first
+   time it asks to read the files of the collection: accept, close everything and open it again the same way.
+   Do not hold R when entering Birth by Sleep from the collection's own menu: it can hang the console.
+3. In **Download**, write `Yokimitsuro/mirage-arena-reborn@nswitch-mod`.
+4. Turn the mod on with **A** and press **+** to build. Leave the app and start the game normally, without R.
+5. Load a save with access to the Mirage Arena, enter it and choose **Online**. Your nickname is your console user's name and a
+   number until you write one in Preferences, Multiplayer (on Switch 2 the console asks you for it). Save the game to keep it.
 
-> De momento solo hay material de estas dos asignaturas; el resto del 2º curso se irá añadiendo según avance.
+**Updates:** use "Look for updates" in OpenKH-NX and build again. The server only accepts the current version.
 
----
+## Your armour's colours
 
-## Horario — 2º DAW
+In the preferences, on the **Multiplayer** tab, paint your armour whole, by pieces or by zones. **Shared
+code** passes the colours of the zones from one player to another: **Generate** makes a code from
+yours, pressing **A** on the code opens the console's keyboard to write another player's, and
+**Apply** shows its colours. Capital and small letters matter. A code written in the chat is already
+there when you open the window.
 
-| Hora | Lunes | Martes | Miércoles | Jueves | Viernes |
-|------|-------|--------|-----------|--------|---------|
-| 15:45-16:45 | Inglés (Guillén) | DIWEB (Navarro) | Optativa (Ocaña) | DWEC (Carvajal) | Despliegue (Vizuete) |
-| 16:45-17:45 | DIWEB (Navarro) | IPE II (Téllez) | IPE II (Téllez) | DWEC (Carvajal) | DWES (Amado) |
-| 17:45-18:45 | DIWEB (Navarro) | DWEC (Carvajal) | Despliegue (Vizuete) | IPE II (Téllez) | DWES (Amado) |
-| 19:00-20:00 | DWES (Amado) | Inglés (Guillén) | DIWEB (Navarro) | DWEC (Carvajal) | DWEC (Carvajal) |
-| 20:00-21:00 | DWES (Amado) | Proyecto (Tello) | DIWEB (Navarro) | Optativa (Ocaña) | DWEC (Carvajal) |
-| 21:00-22:00 | DWES (Amado) | Proyecto (Tello) | DWES (Amado) | Optativa (Ocaña) | DWES (Amado) |
+## What is in here
 
-### Leyenda
+| Folder | Content |
+| --- | --- |
+| `mod.yml` | The game files the mod changes |
+| `assets` | Those files, with the game's own names; HD textures in `remastered`. New `.arc` files, and those with more HD textures than the original, end with a table of them |
+| `atmosphere` | The mod's code (`subsdk2`, `subsdk3` and the `.ips` patch), its settings and the effects |
+| `kaihen` | The same for the native Switch 2 version, with kaiHEN |
 
-- Inglés = Inglés Profesional GS
-- DIWEB = Diseño de Interfaces Web
-- IPE II = Itinerario Personal para la Empleabilidad II
-- DWEC = Desarrollo Web Entorno Cliente
-- DWES = Desarrollo Web Entorno Servidor
-- Proyecto = Proyecto Intermodular DAW
-- Optativa = Gestores de Contenido
-- Despliegue = Despliegue de Aplicaciones
+The code is built from the `nswitch-source` branch of the source repository. `subsdk2`, `subsdk3` and the
+`.ips` go together: always update the three from the same build.
+
+## Credits
+
+- Mod: Yokimitsuro.
+- Switch version: Supersora22.
+- Boss renders in the Arena's enemy selection: [DaniKH](https://github.com/DaniKH1).
+- Christmas lobby: textures and decoration by [DaniKH](https://github.com/DaniKH1).
+- Masks for the armour colours by zones: [DaniKH](https://github.com/DaniKH1).
+- Shared codes for the armour colours: [DaniKH](https://github.com/DaniKH1).
+- Video by SilverTomMedia, used with permission (which one is under Spoilers).
+- Testing: [Supersora22](https://github.com/supersora22) and [DaniKH](https://github.com/DaniKH1).
+- Interface library: [Dear ImGui](https://github.com/ocornut/imgui), under its
+  [MIT License](third-party/DearImGui-LICENSE.txt).
+
+<details>
+<summary><b>Spoilers</b></summary>
+
+- The new fights: Master Eraqus, Vanitas Remnant, the Unknown, Mirror Aqua and Sephiroth.
+- The Christmas tree plays SilverTomMedia's video
+  ["Rockin' Around The Xemnas Tree"](https://www.youtube.com/watch?v=nHCItjl5zQI).
+
+</details>
+
+
+## License
+
+You may install it, play it and share videos of it. **Uploading it elsewhere, publishing modified
+versions or using its files or code in other projects needs permission first.** The full terms are in
+[LICENSE](LICENSE).
+
+Kingdom Hearts and everything that comes from the games belong to Square Enix, Disney and their
+respective owners. This license does not cover them, and no ownership of them is claimed.
